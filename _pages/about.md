@@ -11,7 +11,7 @@ redirect_from:
 
 {% include site-icon.html name="profile" %} Hi! I’m **Prayag**, an Associate Professor in Machine Learning at **Halmstad University**, Sweden.
 
-{% include site-icon.html name="book" %} Visit **[Google Scholar](https://scholar.google.it/citations?hl=en&user=sDnmJ_YAAAAJ&view_op=list_works&sortby=pubdate)** for my research publications and latest citation metrics. *Citation metrics (25 Nov 2026): **19,556 citations; h-index: 67.***
+{% include site-icon.html name="book" %} Visit **[Google Scholar](https://scholar.google.it/citations?hl=en&user=sDnmJ_YAAAAJ&view_op=list_works&sortby=pubdate)** for my research publications and latest citation metrics. *Citation metrics (30 Nov 2026): **19,631 citations; h-index: 67.***
 
 ---
 
