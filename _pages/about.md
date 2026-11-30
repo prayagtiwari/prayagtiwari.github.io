@@ -74,7 +74,7 @@ redirect_from:
 - {% include site-icon.html name="news" %} **[Sep 2024]** 1 paper accepted by [Nature Biomedical Innovations](https://www.nature.com/articles/s44385-024-00003-9).
 - {% include site-icon.html name="news" %} ~~**[Sep 2024]** Hiring PhD Candidate in Multimodal Large Language Models (LLM) for Healthcare at Halmstad University, Sweden.~~
 - {% include site-icon.html name="news" %} **[Sep 2024]** Promoted to **Associate Professor (Docent)** at Halmstad University, Sweden.
-- {% include site-icon.html name="news" %} **[Jul 2024]** 1 paper accepted by [CIKM 2024](https://arxiv.org/abs/2405.10995).
+- {% include site-icon.html name="news" %} **[Jul 2024]** 1 paper accepted by [CIKM 2024](https://dl.acm.org/doi/10.1145/3627673.3679775).
 - {% include site-icon.html name="news" %} **[Jul 2024]** 2 papers accepted by TMLR ([paper 1](https://openreview.net/forum?id=LNvbgBFPMt), [paper 2](https://openreview.net/forum?id=LCPzaR9mML)).
 - {% include site-icon.html name="news" %} **[May 2024]** 2 papers accepted by [IEEE TNNLS](https://ieeexplore.ieee.org/document/10589693) & [IEEE TFS](https://ieeexplore.ieee.org/document/10572363).
 - {% include site-icon.html name="news" %} **[Feb 2024]** Promoted to **Senior Lecturer** at Halmstad University, Sweden.
