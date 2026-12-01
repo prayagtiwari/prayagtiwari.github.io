@@ -2,14 +2,14 @@
 permalink: /
 layout: archive
 title: "About"
-excerpt: "Prayag Tiwari — Associate Professor in Machine Learning at Halmstad University, Sweden, and Associated Member of NaCTeM at The University of Manchester, UK."
+excerpt: "Prayag Tiwari — Associate Professor in Machine Learning at Halmstad University, Sweden, and affiliated with NaCTeM at The University of Manchester, UK."
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
 
-{% include site-icon.html name="profile" %} Hi! I’m **Prayag**, an Associate Professor in Machine Learning at **Halmstad University**, Sweden. I am also an **Associated Member** of the **[National Centre for Text Mining (NaCTeM)](https://www.nactem.ac.uk/people.php)** at **The University of Manchester, UK**.
+{% include site-icon.html name="profile" %} Hi! I’m **Prayag**, an Associate Professor in Machine Learning at **Halmstad University**, Sweden. I am also affiliated with **[NaCTeM, University of Manchester](https://www.nactem.ac.uk/people.php)**, UK.
 
 {% include site-icon.html name="book" %} Visit **[Google Scholar](https://scholar.google.it/citations?hl=en&user=sDnmJ_YAAAAJ&view_op=list_works&sortby=pubdate)** for my research publications and latest citation metrics. *Citation metrics (30 Nov 2026): **19,631 citations; h-index: 67.***
 
@@ -126,3 +126,4 @@ For a full publications list, visit **[Google Scholar](https://scholar.google.it
 - {% include site-icon.html name="article" %} Meli NK, Birdal T, **Tiwari P**, Golyanik V, Moeller M. [Bernstein-Vazirani Networks: Quantum Machine Learning by Interference](https://arxiv.org/abs/2608.19043).
 - {% include site-icon.html name="article" %} **Tiwari P**, Dehdashti S, Safty KH, Bruza P, Notzel J. [Enhancing Quantum Machine Learning: The Power of Non-Linear Optical Reproducing Kernels](https://arxiv.org/abs/2407.13809).
 - {% include site-icon.html name="article" %} Yao B, **Tiwari P**, Li Q. [Self-supervised pre-trained neural network for quantum natural language processing](https://www.sciencedirect.com/science/article/abs/pii/S089360802400933X). **Neural Networks**, 2025.
+
