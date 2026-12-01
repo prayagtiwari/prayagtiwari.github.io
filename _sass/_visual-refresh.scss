@@ -155,8 +155,7 @@ html { font-size: 16px; scroll-padding-top: 1.5rem; }
 .site-shell .author__urls a { font-size: .875rem; padding: .15rem 0; }
 .site-shell .author__urls .author__affiliation a { display: flex; align-items: flex-start; }
 .site-shell .author__affiliation .site-icon { flex-shrink: 0; margin-top: .15rem; }
-.site-shell .author__affiliation-name, .site-shell .author__affiliation-role { display: block; }
-.site-shell .author__affiliation-role { color: var(--muted); }
+.site-shell .author__affiliation-name { display: block; }
 .site-shell .author__urls .fa, .site-shell .author__urls .fas, .site-shell .author__urls .fab, .site-shell .author__urls .ai { color: var(--accent); width: 1.25rem; }
 .site-shell .author__urls-wrapper button { font-size: .875rem; font-weight: 650; border: 1px solid var(--line); border-radius: 6px; background: #fff; color: var(--accent-dark); padding: .6rem .7rem; }
 
