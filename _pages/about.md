@@ -28,7 +28,7 @@ redirect_from:
 
 ### 2026
 
-- {% include site-icon.html name="news" %} **[Dec 2026]** 1 paper accepted at **AAAI 2027**: *Diagonal State Space Models Are Rational Dictionaries: Closed-Form Orthogonalization Removes Kernel-Bank Collapse*.
+- {% include site-icon.html name="news" %} **[Dec 2026]** 1 paper accepted at **AAAI 2027**.
 - {% include site-icon.html name="news" %} **[Oct 2026]** Gave an invited talk, *[Can We Trust LLMs in Finance?](https://prayagtiwari.github.io/files/CanWeTrustLLMsInFinance.pdf)*, at the **FinNLP-2026 Workshop, EMNLP 2026** (Budapest, Hungary).
 - {% include site-icon.html name="news" %} **[Oct 2026]** Serving as an Area Chair for **[ICML 2027](https://icml.cc/Conferences/FutureMeetings)**.
 - {% include site-icon.html name="news" %} **[Sep 2026]** 2 papers accepted at **NeurIPS 2026**: [GeoSym127K](https://openreview.net/forum?id=NO4INpEpCi) (Oral), [Noisy-Label Learning](https://openreview.net/forum?id=ahmoHHobId).
