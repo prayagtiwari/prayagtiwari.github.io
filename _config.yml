@@ -85,6 +85,10 @@ author:
   bio              : "Associate Professor in Machine Learning"
   location         : "Halmstad, Sweden"
   employer         : "Halmstad University"
+  affiliations:
+    - name         : "NaCTeM, University of Manchester"
+      role         : "Affiliated with"
+      url          : "https://www.nactem.ac.uk/people.php"
   pubmed           : 
   googlescholar    : "https://scholar.google.it/citations?hl=en&user=sDnmJ_YAAAAJ&view_op=list_works&sortby=pubdate"
   email            : "prayag.tiwari@ieee.org"
@@ -309,3 +313,4 @@ compress_html:
   clippings: all
   ignore:
     envs: development
+
