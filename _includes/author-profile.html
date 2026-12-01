@@ -28,6 +28,17 @@
       {% if author.employer %}
         <li>{% include site-icon.html name="institution" %} {{ author.employer }}</li>
       {% endif %}
+      {% for affiliation in author.affiliations %}
+        <li class="author__affiliation">
+          <a href="{{ affiliation.url | escape }}">
+            {% include site-icon.html name="institution" %}
+            <span>
+              <span class="author__affiliation-role">{{ affiliation.role | escape }}</span>
+              <span class="author__affiliation-name">{{ affiliation.name | escape }}</span>
+            </span>
+          </a>
+        </li>
+      {% endfor %}
       {% if author.uri %}
         <li><a href="{{ author.uri }}"><i class="fas fa-fw fa-link" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].website_label | default: "Website" }}</a></li>
       {% endif %}
@@ -121,3 +132,4 @@
     </ul>
   </div>
 </div>
+
