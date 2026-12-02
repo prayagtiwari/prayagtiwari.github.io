@@ -29,6 +29,7 @@ redirect_from:
 ### 2026
 
 - {% include site-icon.html name="news" %} **[Dec 2026]** 1 paper accepted at **AAAI 2027**.
+- {% include site-icon.html name="news" %} **[Nov 2026]** Our **GenQAS** research on quantum circuit design was featured in **[Primary](https://theprimary.com/science/2026-11-30/genqas-compact-quantum-circuits)**.
 - {% include site-icon.html name="news" %} **[Oct 2026]** Gave an invited talk, *[Can We Trust LLMs in Finance?](https://prayagtiwari.github.io/files/CanWeTrustLLMsInFinance.pdf)*, at the **FinNLP-2026 Workshop, EMNLP 2026** (Budapest, Hungary).
 - {% include site-icon.html name="news" %} **[Oct 2026]** Serving as an Area Chair for **[ICML 2027](https://icml.cc/Conferences/FutureMeetings)**.
 - {% include site-icon.html name="news" %} **[Sep 2026]** 2 papers accepted at **NeurIPS 2026**: [GeoSym127K](https://openreview.net/forum?id=NO4INpEpCi) (Oral), [Noisy-Label Learning](https://openreview.net/forum?id=ahmoHHobId).
@@ -122,8 +123,7 @@ For a full publications list, visit **[Google Scholar](https://scholar.google.it
 
 ### Quantum Machine Learning
 
-- {% include site-icon.html name="article" %} Kundu A, Jaiswal AK, Feld S, **Tiwari P**. [Generative Replay Mitigates Sample Starvation in Quantum Architecture Search](https://arxiv.org/abs/2609.11248).
+- {% include site-icon.html name="article" %} Kundu A, Jaiswal AK, Feld S, **Tiwari P**. [Generative Replay Mitigates Sample Starvation in Quantum Architecture Search](https://arxiv.org/abs/2609.11248). [Media coverage](https://theprimary.com/science/2026-11-30/genqas-compact-quantum-circuits).
 - {% include site-icon.html name="article" %} Meli NK, Birdal T, **Tiwari P**, Golyanik V, Moeller M. [Bernstein-Vazirani Networks: Quantum Machine Learning by Interference](https://arxiv.org/abs/2608.19043).
 - {% include site-icon.html name="article" %} **Tiwari P**, Dehdashti S, Safty KH, Bruza P, Notzel J. [Enhancing Quantum Machine Learning: The Power of Non-Linear Optical Reproducing Kernels](https://arxiv.org/abs/2407.13809).
 - {% include site-icon.html name="article" %} Yao B, **Tiwari P**, Li Q. [Self-supervised pre-trained neural network for quantum natural language processing](https://www.sciencedirect.com/science/article/abs/pii/S089360802400933X). **Neural Networks**, 2025.
-

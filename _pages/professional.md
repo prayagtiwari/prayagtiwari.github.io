@@ -53,6 +53,13 @@ NeurIPS, ICML, ICLR, CVPR, AAAI, KDD, AISTATS, ICDM, ACL, EMNLP, LREC, COLING, a
 
 Selected reviewing includes **Nature Communications**, **npj Precision Oncology**, **npj Digital Medicine**, **IEEE TPAMI**, **IEEE TNNLS**, **IEEE TIFS**, **Neural Networks**, **Information Sciences**, **Knowledge-Based Systems**, **Information Processing & Management**, and **ACM Computing Surveys**.
 
+## Media coverage
+
+- **30 November 2026 · Primary**  
+  [Synthetic trials help algorithms discover compact quantum circuits](https://theprimary.com/science/2026-11-30/genqas-compact-quantum-circuits).  
+  Coverage of our **GenQAS** research, including my comments on generative replay, simulation results, and the need for validation on quantum hardware.  
+  Research preprint: [Generative Replay Mitigates Sample Starvation in Quantum Architecture Search](https://arxiv.org/abs/2609.11248).
+
 ## Professional memberships
 
 **IEEE Senior Member** · **ELLIS member** · ACM · AAAI · ACL · SIGIR.
