@@ -1,111 +1,69 @@
 ---
 layout: archive
 title: "Teaching"
-intro: "Courses, pedagogy, and research supervision."
+intro: "Course leadership, project-based learning, and research supervision."
 permalink: /teaching/
 author_profile: true
 redirect_from:
   - /teaching
 ---
 
-{% include base_path %}
+My teaching connects mathematical foundations with hands-on machine learning. I use research papers, real-world case studies, and individual and group projects, with feedback throughout the learning process.
 
+## Course leadership at Halmstad
 
+<section class="project-entry" markdown="1">
 
+### Quantum Machine Learning
 
-## Courses Taught
+**Doctoral level · 7.5 credits · FOIT019**  
+**Course responsible:** Autumn 2024; next listed offering: Winter 2027.
 
-### Doctoral Level
-- **Quantum Machine Learning** (FOIT019) – PhD Level (7.5 credits)  
-  **Halmstad University, Sweden** – Winter 2027 
-  Role: [Course Responsible](https://www.hh.se/english/education/courses/quantum-machine-learning.html)
+Quantum computing foundations, quantum classifiers and kernels, variational circuits, and applications of quantum machine learning. My responsibilities include lectures, assignments, research projects, assessment, and grading.
 
-- **Quantum Machine Learning** (FOIT019) – PhD Level (7.5 credits)  
-  **Halmstad University, Sweden** – Fall 2024  
-  Role: [Course Responsible](https://www.hh.se/english/research/doctoral-courses/quantum-machine-learning.html)
+[Course information](https://www.hh.se/english/education/courses/quantum-machine-learning.html)
 
-### Master Level
-- **Learning Systems** (DT8008) – 7.5 credits  
-  **Halmstad University, Sweden** – Winter 2027  
-  
-- **Learning Systems** (DT8008) – 7.5 credits  
-  **Halmstad University, Sweden** – Winter 2026  
-  Role: Course Responsible
-  
-- **Artificial Intelligence** (DT8042) – 7.5 credits  
-  **Halmstad University, Sweden** – Fall 2024  
-  Role: Lecturer
-  
-- **Artificial Intelligence** (DT8042) – 7.5 credits  
-  **Halmstad University, Sweden** – Fall 2023  
-  Role: Lecturer
+</section>
 
-- **Data Mining** (DT8013) – 7.5 credits  
-  **Halmstad University, Sweden** – Fall 2022  
-  Role: Lecturer  
+<section class="project-entry" markdown="1">
 
-- **Artificial Intelligence** (DT8042) – 7.5 credits  
-  **Halmstad University, Sweden** – Fall 2022  
-  Role: Lecturer  
+### Learning Systems
 
-- **Machine Learning: Advanced Probabilistic Methods** (CS-E4820) – 7.5 credits  
-  **Aalto University, Finland** – Winter 2022  
-  Role: Teacher  
+**Master's level · 7.5 credits · DT8008**  
+**Course responsible:** 2025 and 2026; next listed offering: Winter 2027.
 
-### Bachelor Level
-- **Tensor Networks**  
-  **NUST MISIS, Russia** – Winter 2016  
-  Role: Tutor  
+Lectures and assignments are complemented by a self-study project with written and oral assessment. I coordinate course delivery, examinations, and final grading.
 
-- **Engineering Mathematics (I, II, & III)**  
-  **RGPV University, India** – 2012–2014  
-  Role: Course Responsible, Examiner, Teacher (36 hours)  
+</section>
 
-- **Network Analysis**  
-  **RGPV University, India** – 2012–2014  
-  Role: Course Responsible, Examiner, Teacher (36 hours)  
+## Further teaching experience
 
-- **Engineering Mechanics**  
-  **RGPV University, India** – 2012–2014  
-  Role: Course Responsible, Examiner, Teacher (36 hours)  
+- **Artificial Intelligence · DT8042**  
+  Master's level, 7.5 credits, Halmstad University, 2022–2024. Lecturer, with assignments and individual and group projects.
+- **Data Mining · DT8013**  
+  Master's level, 7.5 credits, Halmstad University, 2022. Lecturer, with projects based on real-world case studies.
+- **Machine Learning: Advanced Probabilistic Methods · CS-E4820**  
+  Master's level, Aalto University, Winter 2022. Teaching, preparation of course materials, and assessment.
 
-- **Control Theory**  
-  **RGPV University, India** – 2012–2014  
-  Role: Course Responsible, Examiner, Teacher (36 hours)  
+<details markdown="1">
+<summary>Earlier undergraduate teaching</summary>
 
----
+- **Tensor Networks:** Tutor, NUST MISiS, Winter 2016.
+- **Engineering Mathematics, Network Analysis, Engineering Mechanics, and Control Theory:** Course responsible, examiner, and teacher, RGPV University, 2012–2014.
 
-## Higher Education Pedagogical Training
+</details>
 
-- **The Lecturer, the University and the Assignment** (PE9011) – 2.5 ECTS  
-  **Halmstad University** – Examination Date: 2023-04-28 – Grade: Pass (G)
+## Supervision and mentoring
 
-- **Educational Basic and Didactic Perspectives** (PE9012) – 2.5 ECTS  
-  **Halmstad University** – Examination Date: 2023-05-30 – Grade: Pass (G)
+I supervise doctoral research in LLM security, healthcare language models, and explainable vision, alongside master's research projects. I also served as a mentor at the **CIKM 2023 PhD Symposium** in Birmingham.
 
-- **Course Design and Evaluation** (PE9013) – 2.5 ECTS  
-  **Halmstad University** – Examination Date: 2023-06-09 – Grade: Pass (G)
+[Meet the doctoral researchers and see selected theses]({{ '/people/' | relative_url }})
 
-- **Developing Pedagogical Competence in Analog and Digital Environments** – 4.5 ECTS  
-  **Halmstad University** – Examination Date: 2024-01-18 – Grade: Pass (G)
+## Pedagogical development
 
-- **Educational Reflection and Development: Crafting a Pedagogical Portfolio** – 3 ECTS  
-  **Halmstad University** – Examination Date: 2024-04-30 – Grade: Pass (G)
+- **15 ECTS of higher education pedagogy at Halmstad University**, completed in 2023–2024, covering course design, assessment, didactics, digital learning environments, and reflective teaching practice.
+- **Doctoral supervision training**, Halmstad University, completed in May 2024.
+- **Faculty induction programme**, University of Delhi, 2022.
+- Further training in legally secure examinations at Halmstad and teaching-assistant practice at Aalto.
 
-- **4-Week Faculty Induction/Orientation Programme**  
-  "Faculty in Universities/Colleges/Institutes of Higher Education" – 6 ECTS  
-  **University of Delhi, India** – 21 November – 20 December 2022 – Grade: A+
-
-- **HPC Workshop**: “Legally Secure Examinations – Practical Solutions” – 2 hours  
-  **Halmstad University** – Date: 2023-06-13
-
-- **Workshop**: “Teaching Assistant as a Learning Instructor”  
-  **Aalto University, Finland** – Fall 2021  
-
----
-
-## Research Supervisor Training
-
-- **Doctoral Supervision Course**  
-  **Halmstad University** – Examination Date: 2024-05
-
+For teaching or supervision enquiries, please [get in touch]({{ '/contacts/' | relative_url }}).

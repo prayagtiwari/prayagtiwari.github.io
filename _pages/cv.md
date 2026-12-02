@@ -1,78 +1,79 @@
 ---
 layout: archive
 title: "Curriculum Vitae"
-intro: "Education, professional experience, and research skills."
+intro: "Academic appointments, education, and selected research leadership."
 permalink: /cv/
 author_profile: true
 redirect_from:
   - /resume
 ---
 
-{% include base_path %}
+## Academic profile
 
+I am an **Associate Professor (Docent) in Machine Learning** at the School of Information Technology, **Halmstad University**, Sweden, and affiliated with **[NaCTeM, University of Manchester](https://www.nactem.ac.uk/people.php)**, UK.
+
+<div class="contact-details">
+  <section>
+    <h2>Research leadership</h2>
+    <p>Principal investigator at Halmstad for projects on explainable multimodal LLMs for cybersecurity and medical multimodal language models.</p>
+    <p><a href="{{ '/projects/' | relative_url }}">Funded projects and collaborations</a></p>
+  </section>
+  <section>
+    <h2>Teaching and academic service</h2>
+    <p>Doctoral and master's course leadership, PhD supervision, journal editorships, and area-chair service at leading AI conferences.</p>
+    <p><a href="{{ '/teaching/' | relative_url }}">Teaching</a> · <a href="{{ '/professional/' | relative_url }}">Professional activities</a></p>
+  </section>
+</div>
+
+## Academic appointments
+
+- **September 2024–present · Associate Professor (Docent) in Machine Learning**  
+  Halmstad University, Sweden.
+- **February–August 2024 · Senior Lecturer in Machine Learning**  
+  Halmstad University, Sweden.
+- **August 2022–January 2024 · Assistant Professor in Machine Learning**  
+  Halmstad University, Sweden.
+- **August 2022–January 2024 · Visiting Faculty**  
+  Department of Computer Science, Aalto University, Finland.
+- **February 2021–July 2022 · Postdoctoral Researcher**  
+  Aalto University and the Finnish Center for Artificial Intelligence, Finland.
+- **October 2017–September 2020 · Marie Skłodowska-Curie Research Fellow**  
+  University of Padova, Italy, within the QUARTZ training network.
+
+<details markdown="1">
+<summary>Visiting appointments and earlier experience</summary>
+
+- **January–May 2020:** Visiting Researcher, Faculty of STEM, The Open University, UK.
+- **April–July 2019:** Visiting Researcher, Queensland University of Technology, Australia.
+- **November 2014–June 2017:** Research Assistant, National University of Science and Technology MISiS, Russia.
+- **July 2012–October 2014:** Teacher, RGPV University, India.
+
+</details>
 
 ## Education
 
-- **Ph.D. in Information Engineering** – University of Padova (2021)  
-  *Thesis Title*: Binary Classifier Inspired by Quantum Detection Theory  
+- **Ph.D. in Information Engineering · 2017–2021**  
+  University of Padova, Italy.  
+  Thesis: *Binary Classifier Inspired by Quantum Detection Theory*.
+- **M.Sc. in Innovative Software Systems · 2015–2017**  
+  National University of Science and Technology MISiS, Russia.  
+  Thesis: *Accident Analysis by Using Data Mining Techniques*.
+- **B.E. in Electronic and Communication Engineering · 2008–2012**  
+  RGPV University, India.
 
-- **M.S. in Innovative Software Systems** – National University of Science and Technology MISiS (2017)  
-  *Thesis Title*: Accident Analysis by Using Data Mining Techniques  
+## Selected recognition and fellowships
 
-- **B.E. in Electronic and Communication Engineering** – RGPV University (2012)  
+- **2022 Neural Networks Best Paper Award** for work on cross-modality image generation and augmentation for person re-identification.
+- **Marie Skłodowska-Curie doctoral fellowship**, 2017–2020.
+- **Finnish Center for Artificial Intelligence postdoctoral fellowship**, awarded in 2021.
+- **IEEE Senior Member** and **ELLIS member**.
 
----
+[Awards, fellowships, and highly cited papers]({{ '/awards/' | relative_url }})
 
-## Professional Experience
+## Technical expertise
 
-- **Sept 2024–Ongoing**: Associate Professor  
-  [Halmstad University](https://www.hh.se/pdben?person=52C5C37B-703C-4A11-B31D-E70F516A08A2), Sweden  
-  *Duties*: Research and Teaching in Machine Learning  
+Python and scientific machine learning; MATLAB and R; quantum software including Qiskit and PennyLane. My work combines method development with applications in healthcare, bioinformatics, finance, and intelligent systems.
 
-- **Feb 2024–Aug 2024**: Senior Lecturer  
-  [Halmstad University](https://www.hh.se/pdben?person=52C5C37B-703C-4A11-B31D-E70F516A08A2), Sweden  
-  *Duties*: Research and Teaching in Machine Learning  
+## Further details
 
-- **Aug 2022–Jan 2024**: Assistant Professor  
-  [Halmstad University](https://www.hh.se/pdben?person=52C5C37B-703C-4A11-B31D-E70F516A08A2), Sweden  
-  *Duties*: Research and Teaching in Machine Learning  
-
-- **Aug 2022–Ongoing**: Visiting Researcher  
-  [Aalto University](https://research.aalto.fi/en/persons/prayag-tiwari), Finland  
-  *Duties*: Exploring AI models in Healthcare  
-
-- **Feb 2021–July 2022**: Postdoctoral Researcher  
-  [Aalto University](https://research.aalto.fi/en/persons/prayag-tiwari), Finland  
-  *Duties*: Exploring AI models in Healthcare  
-
-- **Oct 2017–Sep 2020**: Marie Curie Researcher  
-  [Quartz Project](http://www.quartz-itn.eu/projects/esr-11), University of Padova, Italy  
-  *Duties*: Exploring Quantum Inspired Machine Learning Models  
-
-- **Jan 2020–May 2020**: Visiting Researcher  
-  The Open University, U.K.  
-  *Duties*: Cognitive AI, QML  
-
-- **April 2019–July 2019**: Visiting Researcher  
-  Queensland University of Technology, Australia  
-  *Duties*: Quantum Cognitive Models in AI, QML  
-
-- **Sep 2015–May 2017**: Research Assistant  
-  National University of Science and Technology MISiS, Moscow, Russia  
-  *Duties*: Data mining approaches for road and traffic accident analysis  
-
----
-
-## Skills
-
-- **Programming**: Python (Scikit-learn, NumPy, Pandas, TensorFlow, Keras, Pennylane, NLTK), MATLAB, R Studio  
-- **Quantum Software**: Qiskit, myQLM, Pennylane  
-- **Crowd-Sourcing Platforms**: Qualtrics, Prolific  
-
----
-
-## Publications
-
-For a full list of articles, visit my [Google Scholar Profile](https://scholar.google.it/citations?hl=en&user=sDnmJ_YAAAAJ&view_op=list_works&sortby=pubdate).
-
-
+[Publications]({{ '/publications/' | relative_url }}) · [Research group and supervision]({{ '/people/' | relative_url }}) · [Talks and tutorials]({{ '/talks/' | relative_url }}) · [Contact]({{ '/contacts/' | relative_url }})

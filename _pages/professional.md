@@ -1,100 +1,60 @@
 ---
 layout: archive
 title: "Professional Activities"
-intro: "Professional contributions and recognitions."
-
+intro: "Editorial service, conference leadership, research evaluation, and community contributions."
 permalink: /professional/
 author_profile: true
 redirect_from:
   - /professional
 ---
 
-{% include base_path %}
+## Editorial service
 
+- **Action Editor:** [Transactions on Machine Learning Research (TMLR)](https://jmlr.org/tmlr/editorial-board.html).
+- **Associate Editor / editorial board:** *Neural Networks*, *IEEE Transactions on Fuzzy Systems*, *Quantum Machine Intelligence*, and *Alexandria Engineering Journal*.
+- **Guest editorial service:** *Pattern Recognition*, *Information Fusion*, *Image and Vision Computing*, *Journal of Visual Communication and Image Representation*, and *IEEE Transactions on Consumer Electronics*.
 
-## Area Chair
-- **NeurIPS 2026**, **ICML 2027**, **ICLR 2027**, **AAAI 2027**, **AISTATS 2027**, **ACL ARR 2027**
+## Conference leadership
 
-## PC Member
-- **NeurIPS**, **ICLR**, **ICML**, **CVPR**, **KDD**, **AISTATS**, **ICDM**, **ACL**, **EMNLP**, **LREC**, **COLING**, **ACM MM**
+### Area chair
 
----
+- **2027:** NeurIPS, ICML, ICLR, AAAI, AISTATS, and ACL ARR.
+- **2026:** NeurIPS, ICLR, and AAAI.
 
-## Associate & Guest Editor
-- **Transactions on Machine Learning Research (TMLR)**
-- **Quantum Machine Intelligence**, Springer
-- **Neural Networks**, Elsevier
-- **IEEE Transactions on Fuzzy Systems**
-- **Information Fusion**, Elsevier  
-- **Alexandria Engineering Journal**, Elsevier  
-- **IEEE Transactions on Consumer Electronics**  
-- **Image and Vision Computing**, Elsevier  
-- **Journal of Visual Communication and Image Representation**, Elsevier  
+### Programme committees and reviewing
 
+NeurIPS, ICML, ICLR, CVPR, AAAI, KDD, AISTATS, ICDM, ACL, EMNLP, LREC, COLING, and ACM MM.
 
----
+## Research evaluation and mentoring
 
-## Call for Papers
-- ~~**[Dec 2024]** Call for papers:  
-  *"[Special Session: Quantum Machine Learning Algorithms and Applications](https://sites.google.com/view/qml-ijcnn-2025/home)"*  
-  **IJCNN 2025 Special Session**, 
-  **Submission Deadline: January 15, 2025**~~
+- **Grant proposal reviewer:** Netherlands Organisation for Scientific Research (NWO), Swiss National Science Foundation (SNSF), and the Spanish State Research Agency's AI call.
+- **Faculty opponent:** *Product Recognition with OCR Text*, doctoral thesis at the University of Skövde, Sweden, January 2026. [Thesis record](https://www.diva-portal.org/smash/record.jsf?pid=diva2%3A2021302)
+- **Doctoral mentoring:** CIKM 2023 PhD Symposium, Birmingham, UK.
 
-- ~~**[Feb 2024]** Call for papers:  
-  *"[Zero Trust Edge and Federated Learning for Consumer Internet of Things](https://ctsoc.ieee.org/images/TCE_FILES/Approved_CFP/February_2024/TCE_SS_CFP_Zero_Trust_Edge_and_Federated_Learning_for_Consumer_Internet_of_Things.pdf)"*  
-  **IEEE Transactions on Consumer Electronics** *(Impact Factor: 4.3)*~~
+## Selected organising activities
 
-- ~~**[May 2023]** Call for papers:  
-  *"[Transformer Models for Multi-source Visual Fusion and Understanding](https://www.sciencedirect.com/journal/information-fusion/about/call-for-papers#transformer-models-for-multi-source-visual-fusion-and-understanding)"*  
-  **Information Fusion**, Elsevier *(Impact Factor: 17.564)*~~
+- **GaLM at ICDM 2025:** [Graph-Augmented LLMs: Bridging Language and Structured Knowledge](https://iitbhu.ac.in/cf/jcsic/activities/workshops/GaLM).
+- **IEEE MASS 2024:** ESPTA workshop on security and privacy in IoT-enabled applications.
+- **ICDM 2022:** International Workshop on Knowledge Graphs.
+- **2019:** 10th Italian Information Retrieval Workshop, Padova, Italy.
 
-- ~~**[June 2023]** Call for papers:  
-  *"[Human-oriented 3D Vision in the Metaverse](https://www.sciencedirect.com/journal/image-and-vision-computing/about/call-for-papers#human-oriented-3d-vision-in-the-metaverse)"*  
-  **Image and Vision Computing**, Elsevier *(Impact Factor: 3.86)*~~
+<details markdown="1">
+<summary>Selected special issues and past calls</summary>
 
-- ~~**[June 2023]** Call for papers:  
-  *"[Visual Processing Techniques in Harsh Environments](https://www.sciencedirect.com/journal/journal-of-visual-communication-and-image-representation/about/call-for-papers#visual-processing-techniques-in-harsh-environments)"*  
-  **Journal of Visual Communication and Image Representation**, Elsevier *(Impact Factor: 2.6)*~~
+- *Zero Trust Edge and Federated Learning for Consumer Internet of Things* — **IEEE Transactions on Consumer Electronics**. [Call](https://ctsoc.ieee.org/images/TCE_FILES/Approved_CFP/February_2024/TCE_SS_CFP_Zero_Trust_Edge_and_Federated_Learning_for_Consumer_Internet_of_Things.pdf)
+- *Transformer Models for Multi-source Visual Fusion and Understanding* — **Information Fusion**. [Call](https://www.sciencedirect.com/journal/information-fusion/about/call-for-papers#transformer-models-for-multi-source-visual-fusion-and-understanding)
+- *Human-oriented 3D Vision in the Metaverse* — **Image and Vision Computing**. [Call](https://www.sciencedirect.com/journal/image-and-vision-computing/about/call-for-papers#human-oriented-3d-vision-in-the-metaverse)
+- *Visual Processing Techniques in Harsh Environments* — **Journal of Visual Communication and Image Representation**. [Call](https://www.sciencedirect.com/journal/journal-of-visual-communication-and-image-representation/about/call-for-papers#visual-processing-techniques-in-harsh-environments)
+- *Natural and Artificial Cognitive Systems in Medical Image and Signal Processing* — **Frontiers in Neuroscience**. [Research topic](https://www.frontiersin.org/research-topics/55260/natural-and-artificial-cognitive-systems-in-medical-image-and-signal-processing)
 
----
+</details>
 
-## Reviewer
-- **Journals**: Nature Communication, Nature Precision Oncology,  Nature Digital Medicine, Quantum Machine Intelligence, Scientific Reports, NCAA  
-- **IEEE**: TPAMI, TNNLS, TCB, IoTJ, TII, TCBS, Access, TIFS, TFS, TAI, TEM, TSMC  
-- **Elsevier**: Neural Networks, Information Science, Knowledge-Based Systems, Information Processing and Management, Cells@Pattern  
-- **ACM**: Computing Surveys, TOIT, TALLIP  
-- Quantum  
+## Journal reviewing
 
----
+Selected reviewing includes **Nature Communications**, **npj Precision Oncology**, **npj Digital Medicine**, **IEEE TPAMI**, **IEEE TNNLS**, **IEEE TIFS**, **Neural Networks**, **Information Sciences**, **Knowledge-Based Systems**, **Information Processing & Management**, and **ACM Computing Surveys**.
 
-## Media Appearances
-- **[May 2023]**  
-  *"[Aalto University Details Findings in Computing (Eeg Based Emotion Recognition: a Tutorial and Review)](http://ct.moreover.com/?a=50662144070&p=1gw&v=1&x=yV-5EvGDwkc-oCeNkC-VOw)"* by Computer News Today.
+## Professional memberships
 
-- **[May 2023]**  
-  *"[Reports from Halmstad University Add New Data to Findings in Cancer Research (Explainable Quantum Clustering Method To Model Medical Data)](http://ct.moreover.com/?a=50846476815&p=1gw&v=1&x=EokuAL7F68AR3cCK32nyQA)"* by NewsRx Women's Health Daily.
+**IEEE Senior Member** · **ELLIS member** · ACM · AAAI · ACL · SIGIR.
 
-- **[April 2023]**  
-  *"[Investigators at Aalto University Report Findings in COVID-19 (Iomt: a Covid-19 Healthcare System Driven By Federated Learning and Blockchain)](http://ct.moreover.com/?a=50490848597&p=1gw&v=1&x=lZza3tspv21w15hKSP0OHQ)"* by NewsRx COVID-19 Daily.
-
-- **[April 2023]**  
-  *"[Findings from Aalto University Broaden Understanding of Machine Learning (Federated-learning Based Privacy Preservation and Fraud-enabled Blockchain Iomt System for Healthcare)](http://ct.moreover.com/?a=50500356797&p=1gw&v=1&x=uJA5AaW5MsshnfC_RyQznA)"* by Health Policy and Law Daily.
-
-- **[January 2023]**  
-  *"[New Data from Aalto University Illuminate Findings in Technology (Fully Homomorphic Enabled Secure Task Offloading and Scheduling System for Transport Applications)](http://ct.moreover.com/?a=49659972305&p=1gw&v=1&x=4O0492SPW4-zh8qRIQWo6g)"* by Tech Daily News.
-
-- **[December 2022]**  
-  *"[Findings from Aalto University Update Knowledge of Mathematics (C-loss Based Higher Order Fuzzy Inference Systems for Identifying Dna N4-methylcytosine Sites)](http://ct.moreover.com/?a=49431495362&p=1gw&v=1&x=6AXgriIoXctXc0KTUTxblQ)"* by Math Daily News.
-
----
-
-## Professional Memberships
-- **IEEE Senior Member**  
-- ACM, AAAI, ACL, SIGIR  
-
----
-
-## Conference Involvement
-- 10th Italian Information Retrieval Workshop, Padua, Italy  
-- International Workshop on Knowledge Graphs with the 22nd IEEE International Conference on Data Mining  
-- IEEE GLOBECOM 2021 Workshop on Edge-AI and IoT for Connected Health, Madrid, Spain  
+[Invited talks and tutorials]({{ '/talks/' | relative_url }}) · [Research awards]({{ '/awards/' | relative_url }})

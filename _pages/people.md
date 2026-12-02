@@ -1,60 +1,57 @@
 ---
 layout: archive
 title: "People"
-intro: "Academic contributions and collaborations."
+intro: "Doctoral researchers, research colleagues, and selected supervision."
 permalink: /people/
 author_profile: true
 redirect_from:
   - /people
 ---
 
-{% include base_path %}
+## Doctoral researchers at Halmstad
 
+- **Sivadinesh Ponrajan**  
+  Main supervisor · November 2025–present.  
+  LLM security and safe, robust vision-language models.
+- **Alireza Molavi**  
+  Main supervisor · April 2025–present.  
+  Large language models for healthcare.
+- **Vincenzo Buono**  
+  Co-supervisor · August 2023–present.  
+  Explainable vision models.
 
-## Current PhD Students (Halmstad University)
-- **Sivadinesh Ponrajan** (Main supervisor) – Safe and Robust VLMs (Nov 2025 --)
-- **Alireza Molavi** (Main supervisor) – LLMs in Healthcare (April 2025 --)
-- **Vincenzo Buono** (Co-supervisor) – Explainable Vision Models (Aug 2023 --) 
+## Research colleagues
 
----
+- **Guojun Liang**  
+  Postdoctoral researcher, Halmstad University · January 2023–present.  
+  AI for spatiotemporal forecasting.
 
-## Master's Students
-- **Elias Vahlberg** – Halmstad University (HU)  
-- **Hamed Haghjo** – Halmstad University (HU)  
-- **Rohullah Khorami** – Halmstad University (HU)  
-  *Currently: Software Engineer at HMS*  
-- **Fredrik Kortetjarvi** – Halmstad University (HU)  
-  *Currently: Data Scientist at SOS*  
-- **Mekhti Musaev** – Aalto University  
-  *Currently: Data Scientist at Symbio*  
-- **Krahn Maximillian** – Aalto University  
-  *Currently: Researcher at Harvard Medical School, US*  
-- **Several Students** – Nanjing University of Information Science and Technology  
+### Former researchers
 
----
+- **Talha Hanif Butt** — Researcher, Halmstad University, January 2023–December 2024. Predicting truck overtakes using CAN-bus data.
 
-## Researchers
-- **Guojun Liang** – Halmstad University (HU)  
+## Selected master's supervision
 
----
+- **2025 · Emelie Sköld and Rohoullah Rahmat**  
+  Master's thesis, Halmstad University.
+- **2024 · Elias Vahlberg and Hamed Haghjo**  
+  Master's thesis, Halmstad University.
+- **2024 · Ola Maatouk**  
+  Master's thesis, Halmstad University.
+- **2023 · Fredrik Kortetjarvi and Rohullah Khorami**  
+  Separate master's theses, Halmstad University.
+- **2023 · Pedro Foletto Pimenta**  
+  Visiting master's student from the Federal University of Rio Grande do Sul (UFRGS), Brazil.
+- **2022–2023 · Krahn Maximillian and Mekhti Musaev**  
+  Master's research projects, Aalto University.
 
-## Former Researchers
-- **Talha Hanif Butt** – Halmstad University (HU) 
+Additional master's supervision includes projects at **Nanjing University of Information Science and Technology**, **NUST MISiS**, and the **University of Delhi**.
 
----
+## Selected research collaborations
 
-## Visitors
-- **Pedro Foletto Pimenta** – UFRGS Federal University  
+- **Healthcare, biomedical NLP, and language models:** Sophia Ananiadou, Qianqian Xie, Benyou Wang, and Pekka Marttinen.
+- **Quantum machine learning and quantum NLP:** Shahram Dehdashti, Peter Bruza, and Qiuchi Li.
+- **AI for bioinformatics:** Yijie Ding, Fei Guo, and Quan Zou.
+- **Computer vision and multimodal learning:** Xin Ning, Yang Yang, Stan Z. Li, and Yazhou Zhang.
 
----
-
-## Collaborators
-- **Amit Kumar Jaiswal** – University College London  
-- **Shahram Dehdashti** – Technical University of Munich  
-- **Pekka Marttinen** – Aalto University  
-- **Peter Bruza** – Queensland University of Technology  
-- **Benyou Wang** – Chinese University of Hong Kong  
-- **Qianqian Xie** – Yale University  
-- **Qiuchi Li** – University of Copenhagen  
-- **Yijie Ding** – University of Electronic Science and Technology of China  
-- **Xin Ning** – Chinese Academy of Sciences  
+[Explore the collaborative projects]({{ '/projects/' | relative_url }}) · [Teaching and mentoring]({{ '/teaching/' | relative_url }})
