@@ -1,13 +1,13 @@
 ---
-title: "Quantum Machine Learning"
+title: "Review and Challenges in Quantum Machine Learning"
 collection: talks
-type: "Talk"
+type: "Invited Talk"
 permalink: /talks/QML
 venue: "Halmstad University"
 date: 2023-05-16
 location: "Sweden"
 ---
 
-The main goal of this talk is about to provide the basic understanding of Quantum Machine Learning
+A research seminar reviewing quantum machine learning methods, their limitations, and open challenges.
 
 [Download presentation here]({{ site.baseurl }}/files/QML.pdf)

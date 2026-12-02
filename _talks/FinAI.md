@@ -1,14 +1,14 @@
 ---
 title: "Financial Misinformation Detection"
 collection: talks
-type: "Talk"
+type: "Invited Talk"
 permalink: /talks/FinAI
-venue: "ML Research Talk at Morgan Stanley"
+venue: "FinAI Research Talk, Morgan Stanley"
 date: 2026-03-16
-location: "Sweden"
+location: "USA"
 ---
 
-The main goal of this talk is to provide details about Financial Misinformation Detection: Benchmarks, Bias & the Challenge of Reliable AI in Finance.
+An invited industry research talk on financial misinformation detection, covering benchmarks, bias, and the challenges of reliable AI in finance.
 
 
 
