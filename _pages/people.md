@@ -22,9 +22,12 @@ redirect_from:
 
 ## Research colleagues
 
-- **Guojun Liang**  
-  Postdoctoral researcher, Halmstad University · January 2023–present.  
+- **[Guojun Liang](https://scholar.google.com/citations?hl=en&user=FNynKI4AAAAJ)**  
+  Assistant Professor, Halmstad University.  
   AI for spatiotemporal forecasting.
+- **[Zhan Su](https://scholar.google.com/citations?hl=en&user=VzEpVpoAAAAJ)**  
+  Research collaboration at Halmstad University.  
+  Modular large language models (LLMs).
 
 ### Former researchers
 
