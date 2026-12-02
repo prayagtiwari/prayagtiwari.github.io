@@ -26,7 +26,7 @@ redirect_from:
   Assistant Professor, Halmstad University.  
   AI for spatiotemporal forecasting.
 - **[Zhan Su](https://scholar.google.com/citations?hl=en&user=VzEpVpoAAAAJ)**  
-  Research collaboration at Halmstad University.  
+  Assistant Professor, Halmstad University.  
   Modular large language models (LLMs).
 
 ### Former researchers
