@@ -79,7 +79,8 @@
   if (!content) return;
   var definitions = [
     { title: "Conference Proceedings", label: "Conferences", emptyLabel: "conference papers", id: "conference-proceedings" },
-    { title: "Journal Articles", label: "Journals", emptyLabel: "journal articles", id: "journal-articles" }
+    { title: "Journal Articles", label: "Journals", emptyLabel: "journal articles", id: "journal-articles" },
+    { title: "Workshop Papers", label: "Workshops", emptyLabel: "workshop papers", id: "workshop-papers" }
   ];
   var headings = Array.from(content.querySelectorAll("h2"));
   var groups = definitions.map(function (definition) {
@@ -87,8 +88,8 @@
     var list = heading && heading.nextElementSibling;
     if (!list || list.tagName !== "UL") return null;
     return { definition: definition, heading: heading, list: list, items: Array.from(list.children) };
-  });
-  if (groups.some(function (group) { return !group; })) return;
+  }).filter(function (group) { return group !== null; });
+  if (groups.length === 0) return;
 
   function normalize(text) {
     return text.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase()
