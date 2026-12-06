@@ -20,8 +20,8 @@ redirect_from:
   Co-supervisor · August 2023–present.  
   Explainable vision models.
 - **[Monik Raj Behera](https://scholar.google.com/citations?user=Lrz4h9AAAAAJ&hl=en)**  
-  Informal research mentor.  
-  PhD student in Signals and Systems Engineering.
+  PhD student in Signals and Systems Engineering.  
+  I provide informal research mentoring.
 
 ## Research colleagues
 
