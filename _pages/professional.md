@@ -11,7 +11,7 @@ redirect_from:
 ## Editorial service
 
 - **Action Editor:** [Transactions on Machine Learning Research (TMLR)](https://jmlr.org/tmlr/editorial-board.html).
-- **Associate Editor / editorial board:** *Neural Networks*, *IEEE Transactions on Fuzzy Systems*, and *Quantum Machine Intelligence*.
+- **Associate Editor / editorial board:** *[Neural Networks](https://www.sciencedirect.com/journal/neural-networks/about/editorial-board)*, *[IEEE Transactions on Fuzzy Systems](https://cis.ieee.org/publications/t-fuzzy-systems/tfs-editor-and-associate-editors)*, and *[Quantum Machine Intelligence](https://link.springer.com/journal/42484/editorial-board)*.
 - **Guest editorial service:** *Pattern Recognition*, *Information Fusion*, *Image and Vision Computing*, *Journal of Visual Communication and Image Representation*, and *IEEE Transactions on Consumer Electronics*.
 
 ## Conference leadership
