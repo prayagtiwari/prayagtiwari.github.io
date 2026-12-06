@@ -19,6 +19,9 @@ redirect_from:
 - **Vincenzo Buono**  
   Co-supervisor · August 2023–present.  
   Explainable vision models.
+- **[Monik Raj Behera](https://scholar.google.com/citations?user=Lrz4h9AAAAAJ&hl=en)**  
+  Informal research mentor.  
+  PhD student in Signals and Systems Engineering.
 
 ## Research colleagues
 
