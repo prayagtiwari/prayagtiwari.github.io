@@ -96,7 +96,7 @@ redirect_from:
 
 For a full publications list, visit **[Google Scholar](https://scholar.google.it/citations?hl=en&user=sDnmJ_YAAAAJ&view_op=list_works&sortby=pubdate)**.
 
-### Large Language Models, Computer Vision & Multimodal Learning
+### LLMs, Computer Vision & Multimodal AI {#large-language-models-computer-vision--multimodal-learning}
 
 - {% include site-icon.html name="article" %} Liu J, Du J, Liu X, Wang C, **Tiwari P**, Xu M. [Self-Calibrated Consistency can Fight Back for Adversarial Robustness in Vision-Language Models](https://openreview.net/forum?id=TM7PjLDZTr). **ICML 2026**.
 - {% include site-icon.html name="article" %} Wang C, He S, Fang S, Li W, Shen Y, Xu M, Sun Z, **Tiwari P**. [TopAdapter: Topology-Aware Prompt Tuning for Efficient Point Cloud Understanding](https://openreview.net/forum?id=aml4ddsbKL). **ICML 2026**.
