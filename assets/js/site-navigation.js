@@ -80,7 +80,8 @@
   var definitions = [
     { title: "Conference Proceedings", label: "Conferences", emptyLabel: "conference papers", id: "conference-proceedings" },
     { title: "Journal Articles", label: "Journals", emptyLabel: "journal articles", id: "journal-articles" },
-    { title: "Workshop Papers", label: "Workshops", emptyLabel: "workshop papers", id: "workshop-papers" }
+    { title: "Workshop Papers", label: "Workshops", emptyLabel: "workshop papers", id: "workshop-papers" },
+    { title: "Preprints", label: "Preprints", emptyLabel: "preprints", id: "preprints" }
   ];
   var headings = Array.from(content.querySelectorAll("h2"));
   var groups = definitions.map(function (definition) {
