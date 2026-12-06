@@ -11,6 +11,8 @@ redirect_from:
 
 {% include site-icon.html name="profile" %} Hi! I’m **Prayag**, an Associate Professor in Machine Learning at **Halmstad University**, Sweden. I am also affiliated with **[NaCTeM, University of Manchester](https://www.nactem.ac.uk/people.php)**, UK.
 
+Meet the **[Multimodal AI Lab]({{ '/people/' | relative_url }})** at Halmstad University.
+
 {% include site-icon.html name="book" %} Browse my **[selected articles](#selected-articles)** or see **[Google Scholar](https://scholar.google.it/citations?hl=en&user=sDnmJ_YAAAAJ&view_op=list_works&sortby=pubdate)** for my full publication record and latest citation metrics. *Citation metrics (30 Nov 2026): **19,631 citations; h-index: 67.***
 
 ---
