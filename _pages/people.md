@@ -36,14 +36,14 @@ We study how AI models learn and reason across text, images, and other data. Our
 
 ## Selected student papers and preprints
 
-- [Diffusion based Embedding Restoration for Robust VLLMs](https://ida2026.org/accepted-papers/)  
-  Sivadinesh Ponrajan et al. · Accepted at IDA 2026.
 - [Benchmarking and Adapting LLMs for English-Swedish Medical Question Answering](https://arxiv.org/abs/2611.28050)  
   Seyed Alireza Molavi et al. · arXiv preprint, 2026.
 - [Learning to Select, Not Relearn: Hard-Routed Mixtures of Reasoning LoRAs](https://arxiv.org/abs/2606.31413)  
   Seyed Alireza Molavi et al. · arXiv preprint, 2026.
 - [Not All CAMs Are Complete: Completeness as the Key to Faithfulness](https://openreview.net/forum?id=NeeGBwXNs5)  
   Vincenzo Buono et al. · Transactions on Machine Learning Research, 2026.
+- [Attribution Upsampling should Redistribute, Not Interpolate](https://arxiv.org/abs/2603.16067)  
+  Vincenzo Buono et al. · arXiv preprint, 2026.
 
 [View all publications]({{ '/publications/' | relative_url }})
 
