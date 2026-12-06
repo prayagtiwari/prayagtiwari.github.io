@@ -28,7 +28,7 @@ redirect_from:
   </li>
   <li>
     <span class="research-card-heading">{% include site-icon.html name="applications" %}<strong>Applications</strong></span>
-    <span class="research-card-topics">Healthcare, bioinformatics, finance, and intelligent systems</span>
+    <span class="research-card-topics">Healthcare, bioinformatics, finance, and industrial and autonomous systems</span>
   </li>
   <li>
     <span class="research-card-heading">{% include site-icon.html name="trust" %}<strong>Trustworthy AI</strong></span>
