@@ -17,10 +17,24 @@ redirect_from:
 
 ## My Research Interests
 
-- {% include site-icon.html name="learning" %} **Machine Learning:** Quantum machine learning, deep learning, graph neural networks, federated learning, reinforcement learning, and unsupervised feature selection
-- {% include site-icon.html name="multimodal" %} **Multimodal AI:** Large language models, computer vision, multimodal reasoning, and audio-visual generation
-- {% include site-icon.html name="applications" %} **Applications:** Healthcare, bioinformatics, finance, and intelligent systems
-- {% include site-icon.html name="trust" %} **Trustworthy AI:** Model evaluation, explainability and interpretability, robustness, safety, and causal modeling
+<ul role="list">
+  <li>
+    <span class="research-card-heading">{% include site-icon.html name="learning" %}<strong>Machine Learning</strong></span>
+    <span class="research-card-topics">Quantum machine learning, deep learning, graph neural networks, federated learning, reinforcement learning, and unsupervised feature selection</span>
+  </li>
+  <li>
+    <span class="research-card-heading">{% include site-icon.html name="multimodal" %}<strong>Multimodal AI</strong></span>
+    <span class="research-card-topics">Large language models, computer vision, multimodal reasoning, and audio-visual generation</span>
+  </li>
+  <li>
+    <span class="research-card-heading">{% include site-icon.html name="applications" %}<strong>Applications</strong></span>
+    <span class="research-card-topics">Healthcare, bioinformatics, finance, and intelligent systems</span>
+  </li>
+  <li>
+    <span class="research-card-heading">{% include site-icon.html name="trust" %}<strong>Trustworthy AI</strong></span>
+    <span class="research-card-topics">Model evaluation, explainability and interpretability, robustness, safety, and causal modeling</span>
+  </li>
+</ul>
 
 ---
 
