@@ -17,10 +17,10 @@ redirect_from:
 
 ## My Research Interests
 
-- {% include site-icon.html name="learning" %} **Machine Learning:** Quantum Machine Learning, Deep Learning, Graph Neural Networks, Federated Learning, Reinforcement Learning, and Unsupervised Feature Selection
-- {% include site-icon.html name="multimodal" %} **Multimodal AI:** Large Language Models, Computer Vision, and Multimodal Learning
-- {% include site-icon.html name="applications" %} **Applications:** Healthcare, Bioinformatics, Finance, and Intelligent Systems
-- {% include site-icon.html name="trust" %} **Trustworthy AI:** Explainable, Interpretable, Safe, and Causal Models
+- {% include site-icon.html name="learning" %} **Machine Learning:** Quantum machine learning, deep learning, graph neural networks, federated learning, reinforcement learning, and unsupervised feature selection
+- {% include site-icon.html name="multimodal" %} **Multimodal AI:** Large language models, computer vision, multimodal reasoning, and audio-visual generation
+- {% include site-icon.html name="applications" %} **Applications:** Healthcare, bioinformatics, finance, and intelligent systems
+- {% include site-icon.html name="trust" %} **Trustworthy AI:** Model evaluation, explainability and interpretability, robustness, safety, and causal modeling
 
 ---
 
