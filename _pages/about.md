@@ -28,7 +28,7 @@ redirect_from:
 
 ### 2026
 
-- {% include site-icon.html name="news" %} **[Dec 2026]** My [2025–2026 research highlights]({{ '/publications/' | relative_url }}#research-highlights-2025-2026) cover **26 papers across 10 leading AI and machine learning conference venues** (including five Findings papers), with seven at ICML and two papers selected for oral presentation at NeurIPS and AAAI.
+- {% include site-icon.html name="news" %} **[Dec 2026]** My [2025–2026 research highlights]({{ '/publications/' | relative_url }}#research-highlights-2025-2026) cover **26 papers across 10 leading AI and machine learning conference venues**, including seven at ICML and two papers selected for oral presentation at NeurIPS and AAAI.
 - {% include site-icon.html name="news" %} **[Dec 2026]** 1 paper accepted at **AAAI 2027**.
 - {% include site-icon.html name="news" %} **[Nov 2026]** Our **GenQAS** research on quantum circuit design was featured in **[Primary](https://theprimary.com/science/2026-11-30/genqas-compact-quantum-circuits)**.
 - {% include site-icon.html name="news" %} **[Oct 2026]** Gave an invited talk, *[Can We Trust LLMs in Finance?](https://prayagtiwari.github.io/files/CanWeTrustLLMsInFinance.pdf)*, at the **FinNLP-2026 Workshop, EMNLP 2026** (Budapest, Hungary).
