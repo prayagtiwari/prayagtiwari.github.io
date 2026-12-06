@@ -1,14 +1,16 @@
 ---
 layout: archive
-title: "People"
-intro: "Doctoral researchers, research colleagues, and selected supervision."
+title: "Multimodal AI Lab"
+intro: "Halmstad University"
 permalink: /people/
 author_profile: true
 redirect_from:
   - /people
 ---
 
-## Doctoral researchers at Halmstad
+We study how AI models learn and reason across text, images, and other data. Our work focuses on building and evaluating robust, interpretable models, with applications in healthcare and cybersecurity.
+
+## Doctoral researchers
 
 - **[Sivadinesh Ponrajan](https://www.hh.se/english/information-english/search-staff.html?person=7936ED81-EB7E-4BCA-A0C2-E06E2A96EEE5)**  
   Main supervisor · November 2025–present.  
@@ -23,7 +25,7 @@ redirect_from:
   PhD student in Signals and Systems Engineering.  
   I provide informal research mentoring.
 
-## Research colleagues
+## Halmstad research colleagues
 
 - **[Guojun Liang](https://scholar.google.com/citations?hl=en&user=FNynKI4AAAAJ)**  
   Assistant Professor, Halmstad University.  
@@ -32,7 +34,20 @@ redirect_from:
   Assistant Professor, Halmstad University.  
   Modular large language models (LLMs).
 
-### Former researchers
+## Selected student papers and preprints
+
+- [Diffusion based Embedding Restoration for Robust VLLMs](https://ida2026.org/accepted-papers/)  
+  Sivadinesh Ponrajan et al. · Accepted at IDA 2026.
+- [Benchmarking and Adapting LLMs for English-Swedish Medical Question Answering](https://arxiv.org/abs/2611.28050)  
+  Seyed Alireza Molavi et al. · arXiv preprint, 2026.
+- [Learning to Select, Not Relearn: Hard-Routed Mixtures of Reasoning LoRAs](https://arxiv.org/abs/2606.31413)  
+  Seyed Alireza Molavi et al. · arXiv preprint, 2026.
+- [Not All CAMs Are Complete: Completeness as the Key to Faithfulness](https://openreview.net/forum?id=NeeGBwXNs5)  
+  Vincenzo Buono et al. · Transactions on Machine Learning Research, 2026.
+
+[View all publications]({{ '/publications/' | relative_url }})
+
+## Former researchers
 
 - **Talha Hanif Butt** — Researcher, Halmstad University, January 2023–December 2024. Predicting truck overtakes using CAN-bus data.
 
