@@ -20,7 +20,7 @@ redirect_from:
 <ul role="list">
   <li>
     <span class="research-card-heading">{% include site-icon.html name="learning" %}<strong>Machine Learning</strong></span>
-    <span class="research-card-topics">Quantum machine learning, deep learning, graph neural networks, federated learning, reinforcement learning, and unsupervised feature selection</span>
+    <span class="research-card-topics">Quantum machine learning, deep learning, graph neural networks, federated learning, reinforcement learning, and unsupervised learning</span>
   </li>
   <li>
     <span class="research-card-heading">{% include site-icon.html name="multimodal" %}<strong>Multimodal AI</strong></span>
