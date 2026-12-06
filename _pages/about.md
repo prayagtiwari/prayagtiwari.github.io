@@ -110,7 +110,6 @@ For a full publications list, visit **[Google Scholar](https://scholar.google.it
 
 - {% include site-icon.html name="article" %} Wang Y, Gu Z, Mao K, Shao M, Xu M, **Tiwari P**, Shao J, Zhao Q. [Streaming Video Crime Anticipation with Spatio-Temporal Causal Reasoning](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Streaming_Video_Crime_Anticipation_with_Spatio-Temporal_Causal_Reasoning_CVPR_2026_paper.html). **CVPR 2026**.
 - {% include site-icon.html name="article" %} Wang Y, Shen J, Wu Z, Xu Y, Tan S, Xu M, Wang C, Song Z, **Tiwari P**. [MMPG: MoE-based Adaptive Multi-Perspective Graph Fusion for Protein Representation Learning](https://ojs.aaai.org/index.php/AAAI/article/view/37096). **AAAI 2026**.
-- {% include site-icon.html name="article" %} Ozen C, Nowaczyk S, Pashami S, **Tiwari P**. [TSLGBench: Evaluating Gradient Estimators for Latent Graph Learning in Multivariate Time Series](https://link.springer.com/chapter/10.1007/978-3-032-37664-0_4). **ECML PKDD 2026**.
 - {% include site-icon.html name="article" %} Wang Y, Tan S, Shen J, Xu Y, Song H, Xu Q, **Tiwari P**, Xu M. [Enhancing Graph Contrastive Learning for Protein Graphs from Perspective of Invariance](https://openreview.net/forum?id=g2hucDbOJt&noteId=Q8e14paM1i). **ICML 2025**.
 
 ### Healthcare & Bioinformatics
