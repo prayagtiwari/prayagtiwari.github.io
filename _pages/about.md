@@ -44,7 +44,7 @@ Meet the **[Multimodal AI Lab]({{ '/people/' | relative_url }})** at Halmstad Un
 
 ### 2026
 
-- {% include site-icon.html name="news" %} **[Dec 2026]** 5 papers accepted at **ICLR 2027** ([SIMPLE](https://openreview.net/forum?id=6INfgJbusG), [Weight-Space Model Merging](https://openreview.net/forum?id=rq0YmhI2gJ), [Concordia](https://openreview.net/forum?id=GBn937E0mq), [SAMLens](https://openreview.net/forum?id=MpUPrJw5aI), and [BeamScene](https://openreview.net/forum?id=hDLLRkfOGI)).
+- {% include site-icon.html name="news" %} **[Dec 2026]** 5 papers accepted at **ICLR 2027** ([SAMLens](https://openreview.net/forum?id=MpUPrJw5aI), [SGM](https://openreview.net/forum?id=rq0YmhI2gJ), [SIMPLE](https://openreview.net/forum?id=6INfgJbusG), [Concordia](https://openreview.net/forum?id=GBn937E0mq), and [BeamScene](https://openreview.net/forum?id=hDLLRkfOGI)).
 - {% include site-icon.html name="news" %} **[Dec 2026]** My [2025–2026 research highlights]({{ '/publications/' | relative_url }}#research-highlights-2025-2026) bring together **26 papers from leading AI and machine learning conferences**.
 - {% include site-icon.html name="news" %} **[Dec 2026]** 1 paper accepted at **AAAI 2027**.
 - {% include site-icon.html name="news" %} **[Nov 2026]** Our **GenQAS** research on quantum circuit design was featured in **[Primary](https://theprimary.com/science/2026-11-30/genqas-compact-quantum-circuits)**.
