@@ -10,6 +10,8 @@ redirect_from:
 
 We study how AI models learn and reason across text, images, and other data. Our work focuses on building and evaluating robust, interpretable models, with applications in healthcare and cybersecurity.
 
+We welcome collaborations with researchers in Sweden on benchmarks for reliable AI, including evaluation of multilingual language models for healthcare. [Get in touch]({{ '/contacts/' | relative_url }}) to discuss a project.
+
 ## Doctoral researchers
 
 - **[Sivadinesh Ponrajan](https://www.hh.se/english/information-english/search-staff.html?person=7936ED81-EB7E-4BCA-A0C2-E06E2A96EEE5)**  

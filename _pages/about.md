@@ -13,7 +13,7 @@ redirect_from:
 
 Meet the **[Multimodal AI Lab]({{ '/people/' | relative_url }})** at Halmstad University.
 
-{% include site-icon.html name="book" %} Browse my **[selected articles](#selected-articles)** or see **[Google Scholar](https://scholar.google.it/citations?hl=en&user=sDnmJ_YAAAAJ&view_op=list_works&sortby=pubdate)** for my full publication record and latest citation metrics. *Citation metrics (21 Dec 2026): **19,941 citations; h-index: 68.***
+{% include site-icon.html name="book" %} Browse my **[selected articles](#selected-articles)** or search the **[publications list]({{ '/publications/' | relative_url }})**. See **[Google Scholar](https://scholar.google.it/citations?hl=en&user=sDnmJ_YAAAAJ&view_op=list_works&sortby=pubdate)** for the latest figures. *Citation metrics (21 Dec 2026): **19,941 citations; h-index: 68.***
 
 ---
 
@@ -111,7 +111,7 @@ Meet the **[Multimodal AI Lab]({{ '/people/' | relative_url }})** at Halmstad Un
 
 ## Selected Articles
 
-For a full publications list, visit **[Google Scholar](https://scholar.google.it/citations?hl=en&user=sDnmJ_YAAAAJ&view_op=list_works&sortby=pubdate)**.
+Search the **[Publications]({{ '/publications/' | relative_url }})** page for more papers.
 
 ### LLMs, Computer Vision & Multimodal AI {#large-language-models-computer-vision--multimodal-learning}
 
