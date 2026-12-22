@@ -77,6 +77,15 @@
   "use strict";
   var content = document.querySelector(".page-publications .archive__content > div");
   if (!content) return;
+  var highlights = content.querySelector("details > #research-highlights-2025-2026");
+  if (highlights) {
+    function openLinkedHighlights() {
+      if (window.location.hash === "#" + highlights.id) highlights.parentElement.open = true;
+    }
+    window.addEventListener("hashchange", openLinkedHighlights);
+    openLinkedHighlights();
+  }
+
   var definitions = [
     { title: "Conference Proceedings", label: "Conferences", emptyLabel: "conference papers", id: "conference-proceedings" },
     { title: "Journal Articles", label: "Journals", emptyLabel: "journal articles", id: "journal-articles" },
@@ -115,7 +124,9 @@
     link.appendChild(label);
     link.appendChild(group.count);
     jumps.appendChild(link);
-    group.searchText = group.items.map(function (item) { return normalize(item.textContent); });
+    group.searchText = group.items.map(function (item) {
+      return normalize(item.textContent + " " + (item.dataset.search || ""));
+    });
     group.empty = document.createElement("p");
     group.empty.className = "publication-empty";
     group.empty.textContent = "No " + group.definition.emptyLabel + " match your search.";
@@ -173,10 +184,22 @@
     status.textContent = "Showing " + visible + " of " + total + " publications.";
     reset.disabled = query.value.length === 0;
   }
-  query.addEventListener("input", filter);
+  function readSearch() {
+    query.value = new URLSearchParams(window.location.search).get("q") || "";
+    filter();
+  }
+  function updateSearch() {
+    var url = new URL(window.location.href);
+    var value = query.value.trim();
+    if (value) url.searchParams.set("q", value);
+    else url.searchParams.delete("q");
+    if (url.href !== window.location.href) window.history.replaceState(window.history.state, "", url);
+    filter();
+  }
+  query.addEventListener("input", updateSearch);
   function clear() {
     query.value = "";
-    filter();
+    updateSearch();
     query.focus();
   }
   reset.addEventListener("click", clear);
@@ -185,8 +208,9 @@
   });
   form.addEventListener("submit", function (event) {
     event.preventDefault();
-    filter();
+    updateSearch();
   });
-  window.addEventListener("pageshow", filter);
-  filter();
+  window.addEventListener("pageshow", readSearch);
+  window.addEventListener("popstate", readSearch);
+  readSearch();
 }());

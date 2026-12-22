@@ -44,7 +44,7 @@ Meet the **[Multimodal AI Lab]({{ '/people/' | relative_url }})** at Halmstad Un
 
 ### 2026
 
-- {% include site-icon.html name="news" %} **[Dec 2026]** 5 papers accepted at **ICLR 2027** ([SAMLens](https://openreview.net/forum?id=MpUPrJw5aI), [SGM](https://openreview.net/forum?id=rq0YmhI2gJ), [SIMPLE](https://openreview.net/forum?id=6INfgJbusG), [Concordia](https://openreview.net/forum?id=GBn937E0mq), and [BeamScene](https://openreview.net/forum?id=hDLLRkfOGI)).
+- {% include site-icon.html name="news" %} **[Dec 2026]** 5 papers accepted at **[ICLR 2027]({{ '/publications/' | relative_url }}?q=ICLR%202027#conference-proceedings)** ([SAMLens](https://openreview.net/forum?id=MpUPrJw5aI), [SGM](https://openreview.net/forum?id=rq0YmhI2gJ), [SIMPLE](https://openreview.net/forum?id=6INfgJbusG), [Concordia](https://openreview.net/forum?id=GBn937E0mq), and [BeamScene](https://openreview.net/forum?id=hDLLRkfOGI)).
 - {% include site-icon.html name="news" %} **[Dec 2026]** My [2025–2026 research highlights]({{ '/publications/' | relative_url }}#research-highlights-2025-2026) bring together **26 papers from leading AI and machine learning conferences**.
 - {% include site-icon.html name="news" %} **[Dec 2026]** 1 paper accepted at **AAAI 2027** ([arXiv](https://arxiv.org/abs/2612.21828)).
 - {% include site-icon.html name="news" %} **[Nov 2026]** Our **GenQAS** research on quantum circuit design was featured in **[Primary](https://theprimary.com/science/2026-11-30/genqas-compact-quantum-circuits)**.
@@ -57,7 +57,7 @@ Meet the **[Multimodal AI Lab]({{ '/people/' | relative_url }})** at Halmstad Un
 - {% include site-icon.html name="news" %} **[Jun 2026]** Serving as an Area Chair for **[AAAI 2027](https://aaai.org/conference/aaai/aaai-27/)**.
 - {% include site-icon.html name="news" %} **[May 2026]** 5 papers accepted at **ICML 2026**: [SCC](https://openreview.net/forum?id=TM7PjLDZTr), [SpecFlow](https://openreview.net/forum?id=g2yb3LhW4L), [S-SPPO](https://openreview.net/forum?id=uVZUAKrA1t), [DPR-Net](https://openreview.net/forum?id=EdzZDEjpQe) and [TopAdapter](https://openreview.net/forum?id=aml4ddsbKL).
 - {% include site-icon.html name="news" %} **[Apr 2026]** Serving as an Area Chair for **[NeurIPS 2026](https://neurips.cc/)**.
-- {% include site-icon.html name="news" %} **[Apr 2026]** 5 papers accepted at **ACL 2026**.
+- {% include site-icon.html name="news" %} **[Apr 2026]** 5 papers accepted at **[ACL 2026]({{ '/publications/' | relative_url }}?q=ACL%202026#conference-proceedings)**.
 - {% include site-icon.html name="news" %} **[Apr 2026]** Ranked 37th nationally among computer science researchers by **[Research.com](https://research.com/u/prayag-tiwari)**.
 - {% include site-icon.html name="news" %} **[Mar 2026]** Gave an invited talk, *[Financial Misinformation Detection: Benchmarks, Bias & the Challenge of Reliable AI in Finance](https://prayagtiwari.github.io/files/Financial_Misinformation_Detection.pdf)*, at **Morgan Stanley**.
 - {% include site-icon.html name="news" %} **[Feb 2026]** 1 paper accepted at **[CVPR 2026](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Streaming_Video_Crime_Anticipation_with_Spatio-Temporal_Causal_Reasoning_CVPR_2026_paper.html)**.
@@ -66,7 +66,7 @@ Meet the **[Multimodal AI Lab]({{ '/people/' | relative_url }})** at Halmstad Un
 - {% include site-icon.html name="news" %} **[Jan 2026]** Served as the faculty opponent for the PhD thesis *[Product Recognition with OCR Text](https://www.diva-portal.org/smash/record.jsf?pid=diva2%3A2021302&dswid=-6364)* at the **University of Skövde**, Sweden.
 
 <details markdown="1">
-  <summary>Old News</summary>
+  <summary>Old News (2023–2025)</summary>
 
 ### 2025
 
@@ -91,7 +91,7 @@ Meet the **[Multimodal AI Lab]({{ '/people/' | relative_url }})** at Halmstad Un
 - {% include site-icon.html name="news" %} **[Dec 2024]** 1 paper accepted by [AAAI 2025](https://ojs.aaai.org/index.php/AAAI/article/view/32810).
 - {% include site-icon.html name="news" %} ~~**[Dec 2024]** Special Session: [Quantum Machine Learning Algorithms and Applications, IJCNN 2025](https://sites.google.com/view/qml-ijcnn-2025/home).~~
 - {% include site-icon.html name="news" %} **[Oct 2024]** 1 paper accepted by [TMLR](https://openreview.net/forum?id=SgxeJW4DGk).
-- {% include site-icon.html name="news" %} **[Sep 2024]** 1 paper accepted by [Nature Biomedical Innovations](https://www.nature.com/articles/s44385-024-00003-9).
+- {% include site-icon.html name="news" %} **[Sep 2024]** 1 paper accepted by [npj Biomedical Innovations](https://www.nature.com/articles/s44385-024-00003-9).
 - {% include site-icon.html name="news" %} ~~**[Sep 2024]** Hiring PhD Candidate in Multimodal Large Language Models (LLM) for Healthcare at Halmstad University, Sweden.~~
 - {% include site-icon.html name="news" %} **[Sep 2024]** Promoted to **Associate Professor (Docent)** at Halmstad University, Sweden.
 - {% include site-icon.html name="news" %} **[Jul 2024]** 1 paper accepted by [CIKM 2024](https://dl.acm.org/doi/10.1145/3627673.3679775).
@@ -126,14 +126,14 @@ Search the **[Publications]({{ '/publications/' | relative_url }})** page for mo
 ### Graph Neural Networks
 
 - {% include site-icon.html name="article" %} Wang Y, Gu Z, Mao K, Shao M, Xu M, **Tiwari P**, Shao J, Zhao Q. [Streaming Video Crime Anticipation with Spatio-Temporal Causal Reasoning](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Streaming_Video_Crime_Anticipation_with_Spatio-Temporal_Causal_Reasoning_CVPR_2026_paper.html). **CVPR 2026**.
-- {% include site-icon.html name="article" %} Wang Y, Shen J, Wu Z, Xu Y, Tan S, Xu M, Wang C, Song Z, **Tiwari P**. [MMPG: MoE-based Adaptive Multi-Perspective Graph Fusion for Protein Representation Learning](https://ojs.aaai.org/index.php/AAAI/article/view/37096). **AAAI 2026**.
+- {% include site-icon.html name="article" %} Wang Y, Shen J, Wu Z, Xu Y, Tan S, Xu M, Wang C, Song Z, **Tiwari P**. [M²PG: MoE-based Adaptive Multi-Perspective Graph Fusion for Protein Representation Learning](https://ojs.aaai.org/index.php/AAAI/article/view/37096). **AAAI 2026**.
 - {% include site-icon.html name="article" %} Wang Y, Tan S, Shen J, Xu Y, Song H, Xu Q, **Tiwari P**, Xu M. [Enhancing Graph Contrastive Learning for Protein Graphs from Perspective of Invariance](https://openreview.net/forum?id=g2hucDbOJt&noteId=Q8e14paM1i). **ICML 2025**.
 
 ### Healthcare & Bioinformatics
 
 - {% include site-icon.html name="article" %} Yao B, Li Q, Zhang Y, Yang S, Zhang B, **Tiwari P**, Qin J. [NurValues: Real-World Nursing Values Evaluation for Large Language Models in Clinical Context](https://openreview.net/forum?id=ZTAvANYFL5). **ICLR 2026**.
 - {% include site-icon.html name="article" %} Lin G, Zhang X, Ren Z, Zou Q, **Tiwari P**, Zhou C, Ding Y. [TAPB: An Interventional Debiasing Framework for Alleviating Target Prior Bias in Drug-Target Interaction Prediction](https://www.nature.com/articles/s41467-025-66915-1). **Nature Communications**, 2025.
-- {% include site-icon.html name="article" %} Liao Q, Zhang Y, Chu Y, Ding Y, Liu Z, Zhao X, Wang Y, Wan J, Ding Y, **Tiwari P**, Zou Q. [Application of Artificial Intelligence In Drug-target Interactions Prediction: A Review](https://www.nature.com/articles/s44385-024-00003-9). **Nature Biomedical Innovations**, 2025.
+- {% include site-icon.html name="article" %} Liao Q, Zhang Y, Chu Y, Ding Y, Liu Z, Zhao X, Wang Y, Wan J, Ding Y, **Tiwari P**, Zou Q. [Application of Artificial Intelligence In Drug-target Interactions Prediction: A Review](https://www.nature.com/articles/s44385-024-00003-9). **npj Biomedical Innovations**, 2025.
 - {% include site-icon.html name="article" %} Wu H, Liu J, Jiang T, Zou Q, Qi S, Cui Z, **Tiwari P**, Ding Y. [AttentionMGT-DTA: A Multi-Modal Drug-Target Affinity Prediction Using Graph Transformer and Attention Mechanism](https://www.sciencedirect.com/science/article/pii/S089360802300641X). **Neural Networks**, 2024.
 
 ### Quantum Machine Learning
