@@ -13,7 +13,7 @@ redirect_from:
 
 Meet the **[Multimodal AI Lab]({{ '/people/' | relative_url }})** at Halmstad University.
 
-{% include site-icon.html name="book" %} Browse my **[selected articles](#selected-articles)** or search the **[publications list]({{ '/publications/' | relative_url }})**. See **[Google Scholar](https://scholar.google.it/citations?hl=en&user=sDnmJ_YAAAAJ&view_op=list_works&sortby=pubdate)** for the latest figures. *Citation metrics (21 Dec 2026): **19,941 citations; h-index: 68.***
+{% include site-icon.html name="book" %} Browse my **[selected articles](#selected-articles)** or search the **[publications list]({{ '/publications/' | relative_url }})**. See **[Google Scholar](https://scholar.google.it/citations?hl=en&user=sDnmJ_YAAAAJ&view_op=list_works&sortby=pubdate)** for the latest figures. *Citation metrics (26 Dec 2026): **20,029 citations; h-index: 68.***
 
 ---
 
