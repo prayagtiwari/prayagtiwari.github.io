@@ -1,0 +1,33 @@
+/* Shared by Selected Articles and the full publication list. */
+.paper-venue, .paper-oral {
+  padding: .2rem .55rem;
+  border-radius: .35rem;
+  background: #edf4f5;
+  color: #215768;
+  font-size: .8125rem;
+  font-weight: 700;
+  text-wrap: balance;
+}
+
+.paper-venue[data-venue="ICLR"],
+.paper-venue[data-venue="TMLR"] { background: #f3edfb; color: #64428c; }
+.paper-venue[data-venue="ICML"],
+.paper-venue[data-venue="IEEE"] { background: #edf2ff; color: #344f99; }
+.paper-venue[data-venue="NeurIPS"],
+.paper-venue[data-venue="ACM"] { background: #e6f5ee; color: #196047; }
+.paper-venue[data-venue="Preprint"] { background: #eef1f4; color: #485c69; }
+.paper-oral { background: #fff1d9; color: #8a4c08; }
+
+/* Keep each inline venue and year together, wrapping long names within the badge. */
+.page-publications .paper-venue {
+  display: inline-block;
+  box-sizing: border-box;
+  max-width: 100%;
+  margin-block: .15rem;
+  line-height: 1.45;
+  vertical-align: middle;
+  text-align: center;
+  overflow-wrap: anywhere;
+
+  b { font-weight: inherit; }
+}

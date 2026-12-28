@@ -96,22 +96,6 @@
 
   .paper-resources { display: inline-flex; gap: .75rem; }
 
-  .paper-venue, .paper-oral {
-    padding: .2rem .55rem;
-    border-radius: .35rem;
-    background: #edf4f5;
-    color: #215768;
-    font-size: .8125rem;
-    font-weight: 700;
-    text-wrap: balance;
-  }
-
-  .paper-venue[data-venue="ICLR"] { background: #f3edfb; color: #64428c; }
-  .paper-venue[data-venue="ICML"] { background: #edf2ff; color: #344f99; }
-  .paper-venue[data-venue="NeurIPS"] { background: #e6f5ee; color: #196047; }
-  .paper-venue[data-venue="Preprint"] { background: #eef1f4; color: #485c69; }
-  .paper-oral { background: #fff1d9; color: #8a4c08; }
-
   @media (max-width: 43em) {
     > li { grid-template-columns: minmax(0, 1fr); }
     .paper-meta { justify-content: flex-start; max-width: none; text-align: left; }
