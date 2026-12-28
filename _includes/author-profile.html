@@ -4,7 +4,7 @@
   {% assign author = site.data.authors[page.author] %}{% else %}{% assign author = site.author %}
 {% endif %}
 
-<div itemscope itemtype="http://schema.org/Person">
+<div itemscope itemtype="https://schema.org/Person" itemid="{{ site.url }}{{ site.baseurl }}/#person">
 
   <div class="author__avatar">
     {% if author.avatar contains "://" %}
@@ -15,7 +15,7 @@
   </div>
 
   <div class="author__content">
-    <h3 class="author__name">{{ author.name }}</h3>
+    <h3 class="author__name" itemprop="name">{{ author.name }}</h3>
     {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
   </div>
 
@@ -26,7 +26,11 @@
         <li>{% include site-icon.html name="location" %} {{ author.location }}</li>
       {% endif %}
       {% if author.employer %}
-        <li>{% include site-icon.html name="institution" %} {{ author.employer }}</li>
+        <li class="author__affiliation">
+          {% if author.employer_profile %}<a href="{{ author.employer_profile | escape }}">{% endif %}
+          {% include site-icon.html name="institution" %}<span>{{ author.employer | escape }}</span>
+          {% if author.employer_profile %}</a>{% endif %}
+        </li>
       {% endif %}
       {% for affiliation in author.affiliations %}
         <li class="author__affiliation">

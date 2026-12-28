@@ -2,18 +2,20 @@
 permalink: /
 layout: archive
 title: "About"
-excerpt: "Prayag Tiwari — Associate Professor in Machine Learning at Halmstad University, Sweden, and affiliated with NaCTeM at The University of Manchester, UK."
+seo_title: "Prayag Tiwari | Machine Learning & Multimodal AI | Halmstad University"
+excerpt: "Prayag Tiwari, Associate Professor (Docent) in Machine Learning at Halmstad University, Sweden. Multimodal AI Lab and NaCTeM, University of Manchester."
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
 
-{% include site-icon.html name="profile" %} Hi! I’m **Prayag**, an Associate Professor in Machine Learning at **Halmstad University**, Sweden. I am also affiliated with **[NaCTeM, University of Manchester](https://www.nactem.ac.uk/people.php)**, UK.
+{% include site-icon.html name="profile" %} I’m **Prayag Tiwari**, Associate Professor (Docent) in Machine Learning at **[Halmstad University]({{ site.author.employer_profile }})**, Sweden. I’m also affiliated with **[NaCTeM, University of Manchester](https://www.nactem.ac.uk/people.php)**, UK.
 
-Meet the **[Multimodal AI Lab]({{ '/people/' | relative_url }})** at Halmstad University.
+Our **[Multimodal AI Lab]({{ '/people/' | relative_url }})** studies how AI models reason across text, images, and video. We develop ways to make their decisions more reliable and easier to explain.
 
-{% include site-icon.html name="book" %} Browse my **[selected articles](#selected-articles)** or search the **[publications list]({{ '/publications/' | relative_url }})**. See **[Google Scholar](https://scholar.google.it/citations?hl=en&user=sDnmJ_YAAAAJ&view_op=list_works&sortby=pubdate)** for the latest figures. *Citation metrics (28 Dec 2026): **20,063 citations; h-index: 68.***
+{% include site-icon.html name="book" %} **[Explore selected articles](#selected-articles)** or **[search all publications]({{ '/publications/' | relative_url }})**.<br>
+[Google Scholar]({{ site.author.googlescholar }}) · *Citation metrics (28 Dec 2026): **20,063 citations; h-index: 68.***
 
 ---
 
@@ -111,34 +113,6 @@ Meet the **[Multimodal AI Lab]({{ '/people/' | relative_url }})** at Halmstad Un
 
 ## Selected Articles
 
-Search the **[Publications]({{ '/publications/' | relative_url }})** page for more papers.
+{% include selected-articles.html %}
 
-### LLMs, Computer Vision & Multimodal AI {#large-language-models-computer-vision--multimodal-learning}
-
-- {% include site-icon.html name="article" %} Liu J, Du J, Liu X, Wang C, **Tiwari P**, Xu M. [Self-Calibrated Consistency can Fight Back for Adversarial Robustness in Vision-Language Models](https://openreview.net/forum?id=TM7PjLDZTr). **ICML 2026**.
-- {% include site-icon.html name="article" %} Wang C, He S, Fang S, Li W, Shen Y, Xu M, Sun Z, **Tiwari P**. [TopAdapter: Topology-Aware Prompt Tuning for Efficient Point Cloud Understanding](https://openreview.net/forum?id=aml4ddsbKL). **ICML 2026**.
-- {% include site-icon.html name="article" %} Shen Y, Bi Q, Wang Z, Yang Z, Wang C, Zhang Z, **Tiwari P**, Pimentel AD, Pathania A. [Efficient Multimodal Spatial Reasoning via Dynamic and Asymmetric Routing](https://openreview.net/forum?id=BQASoLmREU). **ICLR 2026**.
-- {% include site-icon.html name="article" %} Wang C, He S, Fang S, Hu Z, Huang JH, Shen Y, **Tiwari P**. [Reasoning Beyond Points: A Visual Introspective Approach for Few-Shot 3D Segmentation](https://openreview.net/forum?id=r8zHRmM4uE). **NeurIPS 2025**.
-- {% include site-icon.html name="article" %} Wang C, Fang X, **Tiwari P**. [DyPolySeg: Taylor Series-Inspired Dynamic Polynomial Fitting Network for Few-shot Point Cloud Semantic Segmentation](https://openreview.net/forum?id=BGDSSSJWot). **ICML 2025**.
-- {% include site-icon.html name="article" %} Wang C, He S, Fang X, Han J, Liu Z, Ning X, Li W, **Tiwari P**. [Point Clouds Meets Physics: Dynamic Acoustic Field Fitting Network for Point Cloud Understanding](https://openaccess.thecvf.com/content/CVPR2025/html/Wang_Point_Clouds_Meets_Physics_Dynamic_Acoustic_Field_Fitting_Network_for_CVPR_2025_paper.html). **CVPR 2025**.
-- {% include site-icon.html name="article" %} Wang C, He S, Fang X, Wu M, Lam SK, **Tiwari P**. [Taylor Series-Inspired Local Structure Fitting Network for Few-shot Point Cloud Semantic Segmentation](https://ojs.aaai.org/index.php/AAAI/article/view/32810). **AAAI 2025**.
-
-### Graph Neural Networks
-
-- {% include site-icon.html name="article" %} Wang Y, Gu Z, Mao K, Shao M, Xu M, **Tiwari P**, Shao J, Zhao Q. [Streaming Video Crime Anticipation with Spatio-Temporal Causal Reasoning](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Streaming_Video_Crime_Anticipation_with_Spatio-Temporal_Causal_Reasoning_CVPR_2026_paper.html). **CVPR 2026**.
-- {% include site-icon.html name="article" %} Wang Y, Shen J, Wu Z, Xu Y, Tan S, Xu M, Wang C, Song Z, **Tiwari P**. [M²PG: MoE-based Adaptive Multi-Perspective Graph Fusion for Protein Representation Learning](https://ojs.aaai.org/index.php/AAAI/article/view/37096). **AAAI 2026**.
-- {% include site-icon.html name="article" %} Wang Y, Tan S, Shen J, Xu Y, Song H, Xu Q, **Tiwari P**, Xu M. [Enhancing Graph Contrastive Learning for Protein Graphs from Perspective of Invariance](https://openreview.net/forum?id=g2hucDbOJt&noteId=Q8e14paM1i). **ICML 2025**.
-
-### Healthcare & Bioinformatics
-
-- {% include site-icon.html name="article" %} Yao B, Li Q, Zhang Y, Yang S, Zhang B, **Tiwari P**, Qin J. [NurValues: Real-World Nursing Values Evaluation for Large Language Models in Clinical Context](https://openreview.net/forum?id=ZTAvANYFL5). **ICLR 2026**.
-- {% include site-icon.html name="article" %} Lin G, Zhang X, Ren Z, Zou Q, **Tiwari P**, Zhou C, Ding Y. [TAPB: An Interventional Debiasing Framework for Alleviating Target Prior Bias in Drug-Target Interaction Prediction](https://www.nature.com/articles/s41467-025-66915-1). **Nature Communications**, 2025.
-- {% include site-icon.html name="article" %} Liao Q, Zhang Y, Chu Y, Ding Y, Liu Z, Zhao X, Wang Y, Wan J, Ding Y, **Tiwari P**, Zou Q. [Application of Artificial Intelligence In Drug-target Interactions Prediction: A Review](https://www.nature.com/articles/s44385-024-00003-9). **npj Biomedical Innovations**, 2025.
-- {% include site-icon.html name="article" %} Wu H, Liu J, Jiang T, Zou Q, Qi S, Cui Z, **Tiwari P**, Ding Y. [AttentionMGT-DTA: A Multi-Modal Drug-Target Affinity Prediction Using Graph Transformer and Attention Mechanism](https://www.sciencedirect.com/science/article/pii/S089360802300641X). **Neural Networks**, 2024.
-
-### Quantum Machine Learning
-
-- {% include site-icon.html name="article" %} Kundu A, Jaiswal AK, Feld S, **Tiwari P**. [Generative Replay Mitigates Sample Starvation in Quantum Architecture Search](https://arxiv.org/abs/2609.11248). [Media coverage](https://theprimary.com/science/2026-11-30/genqas-compact-quantum-circuits).
-- {% include site-icon.html name="article" %} Meli NK, Birdal T, **Tiwari P**, Golyanik V, Moeller M. [Bernstein-Vazirani Networks: Quantum Machine Learning by Interference](https://arxiv.org/abs/2608.19043).
-- {% include site-icon.html name="article" %} **Tiwari P**, Dehdashti S, Safty KH, Bruza P, Notzel J. [Enhancing Quantum Machine Learning: The Power of Non-Linear Optical Reproducing Kernels](https://arxiv.org/abs/2407.13809).
-- {% include site-icon.html name="article" %} Yao B, **Tiwari P**, Li Q. [Self-supervised pre-trained neural network for quantum natural language processing](https://www.sciencedirect.com/science/article/abs/pii/S089360802400933X). **Neural Networks**, 2025.
+[Search all publications →]({{ '/publications/' | relative_url }})

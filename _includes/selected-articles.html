@@ -1,0 +1,24 @@
+{% for group in site.data.selected_articles %}
+<h3 id="{{ group.id }}">{{ group.heading | escape }}</h3>
+<ul class="selected-papers" role="list">
+  {% for paper in group.papers %}
+  <li>
+    <div class="paper-info">
+      <a class="paper-title" href="{{ paper.url | escape }}">{% if paper.alias %}{{ paper.alias | escape }} · {% endif %}{{ paper.title | escape }}</a>
+      <span class="paper-authors">{{ paper.authors | escape | replace: 'Tiwari P', '<strong>Tiwari P</strong>' }}</span>
+    </div>
+    <div class="paper-meta">
+      <span class="paper-venue" data-venue="{{ paper.venue | escape }}">{{ paper.venue | escape }} {{ paper.year }}</span>
+      {% if paper.oral %}<span class="paper-oral">Oral</span>{% endif %}
+      {% if paper.resources %}
+      <span class="paper-resources">
+        {% for link in paper.resources %}
+          <a href="{{ link[1] | escape }}" aria-label="{{ link[0] | escape }} for {{ paper.title | escape }}">{{ link[0] | escape }}</a>
+        {% endfor %}
+      </span>
+      {% endif %}
+    </div>
+  </li>
+  {% endfor %}
+</ul>
+{% endfor %}

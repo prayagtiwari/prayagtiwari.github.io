@@ -1,0 +1,110 @@
+- heading: "Machine Learning, Computer Vision & Multimodal AI"
+  id: large-language-models-computer-vision--multimodal-learning
+  papers:
+    - title: "SAMLens: Canonical Quality Can Hide Negative-Point Reversal in Specialized Segment Anything Models"
+      authors: "Chen H, Wang C, Ning X, Tiwari P"
+      venue: "ICLR"
+      year: 2027
+      url: "https://openreview.net/forum?id=MpUPrJw5aI"
+    - title: "Weight-Space Graph Signal Processing for Multi-Resolution Model Merging"
+      alias: "SGM"
+      authors: "Behera MR, Su Z, Tiwari P, Taghiyarrenani Z, Fan Y, Rögnvaldsson TS"
+      venue: "ICLR"
+      year: 2027
+      url: "https://openreview.net/forum?id=rq0YmhI2gJ"
+      resources:
+        Research note: "https://bmonikraj.github.io/blog/spectral-graph-merging/"
+    - title: "Spectral-Progressive Thought Flow for Lightweight Multimodal Reasoning"
+      alias: "SpecFlow"
+      authors: "Shen Y, Yang Z, Bi Q, Wang C, Wang S, Huang JH, Floros G, Tiwari P, Pathania A"
+      venue: "ICML"
+      year: 2026
+      url: "https://proceedings.mlr.press/v306/shen26y.html"
+    - title: "Self-Calibrated Consistency can Fight Back for Adversarial Robustness in Vision-Language Models"
+      authors: "Liu J, Du J, Liu X, Li S, Ma S, Wang C, Tiwari P, Xu M"
+      venue: "ICML"
+      year: 2026
+      url: "https://proceedings.mlr.press/v306/liu26ac.html"
+      resources:
+        Code: "https://github.com/JXLiu-AI/SCC"
+        Project: "https://jxliu-ai.github.io/scc-page/"
+    - title: "TopAdapter: Topology-Aware Prompt Tuning for Efficient Point Cloud Understanding"
+      authors: "Wang C, He S, Fang X, Li W, Shen Y, Xu M, Sun Z, Tiwari P"
+      venue: "ICML"
+      year: 2026
+      url: "https://proceedings.mlr.press/v306/wang26br.html"
+    - title: "Memorization Is Folding: Topological Signatures of Noisy-Label Learning"
+      authors: "Sun Z, Mo F, Tiwari P, Xia K"
+      venue: "NeurIPS"
+      year: 2026
+      url: "https://openreview.net/forum?id=ahmoHHobId"
+
+- heading: "Graph Neural Networks"
+  id: graph-neural-networks
+  papers:
+    - title: "Streaming Video Crime Anticipation with Spatio-Temporal Causal Reasoning"
+      authors: "Wang Y, Gu Z, Mao K, Shao M, Xu M, Tiwari P, Shao J, Zhao Q"
+      venue: "CVPR"
+      year: 2026
+      url: "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Streaming_Video_Crime_Anticipation_with_Spatio-Temporal_Causal_Reasoning_CVPR_2026_paper.html"
+    - title: "M²PG: MoE-based Adaptive Multi-Perspective Graph Fusion for Protein Representation Learning"
+      authors: "Wang Y, Shen J, Wu Z, Xu Y, Tan S, Xu M, Wang C, Song Z, Tiwari P"
+      venue: "AAAI"
+      year: 2026
+      oral: true
+      url: "https://ojs.aaai.org/index.php/AAAI/article/view/37096"
+    - title: "Enhancing Graph Contrastive Learning for Protein Graphs from Perspective of Invariance"
+      authors: "Wang Y, Tan S, Shen J, Xu Y, Song H, Xu Q, Tiwari P, Xu M"
+      venue: "ICML"
+      year: 2025
+      url: "https://proceedings.mlr.press/v267/wang25cv.html"
+
+- heading: "Healthcare & Bioinformatics"
+  id: healthcare--bioinformatics
+  papers:
+    - title: "NurValues: Real-World Nursing Values Evaluation for Large Language Models in Clinical Context"
+      authors: "Yao B, Li Q, Zhang Y, Yang S, Zhang B, Tiwari P, Qin J"
+      venue: "ICLR"
+      year: 2026
+      url: "https://openreview.net/forum?id=ZTAvANYFL5"
+    - title: "TAPB: An Interventional Debiasing Framework for Alleviating Target Prior Bias in Drug-Target Interaction Prediction"
+      authors: "Lin G, Zhang X, Ren Z, Zou Q, Tiwari P, Zhou C, Ding Y"
+      venue: "Nature Communications"
+      year: 2025
+      url: "https://www.nature.com/articles/s41467-025-66915-1"
+    - title: "Application of Artificial Intelligence In Drug-target Interactions Prediction: A Review"
+      authors: "Liao Q, Zhang Y, Chu Y, Ding Y, Liu Z, Zhao X, Wang Y, Wan J, Ding Y, Tiwari P, Zou Q"
+      venue: "npj Biomedical Innovations"
+      year: 2025
+      url: "https://www.nature.com/articles/s44385-024-00003-9"
+    - title: "AttentionMGT-DTA: A Multi-Modal Drug-Target Affinity Prediction Using Graph Transformer and Attention Mechanism"
+      authors: "Wu H, Liu J, Jiang T, Zou Q, Qi S, Cui Z, Tiwari P, Ding Y"
+      venue: "Neural Networks"
+      year: 2024
+      url: "https://www.sciencedirect.com/science/article/pii/S089360802300641X"
+
+- heading: "Quantum Machine Learning"
+  id: quantum-machine-learning
+  papers:
+    - title: "Generative Replay Mitigates Sample Starvation in Quantum Architecture Search"
+      authors: "Kundu A, Jaiswal AK, Feld S, Tiwari P"
+      venue: "Preprint"
+      year: 2026
+      url: "https://arxiv.org/abs/2609.11248"
+      resources:
+        Media coverage: "https://theprimary.com/science/2026-11-30/genqas-compact-quantum-circuits"
+    - title: "Bernstein-Vazirani Networks: Quantum Machine Learning by Interference"
+      authors: "Meli NK, Birdal T, Tiwari P, Golyanik V, Moeller M"
+      venue: "Preprint"
+      year: 2026
+      url: "https://arxiv.org/abs/2608.19043"
+    - title: "Enhancing Quantum Machine Learning: The Power of Non-Linear Optical Reproducing Kernels"
+      authors: "Tiwari P, Dehdashti S, Safty KH, Bruza P, Notzel J"
+      venue: "Preprint"
+      year: 2024
+      url: "https://arxiv.org/abs/2407.13809"
+    - title: "Self-supervised pre-trained neural network for quantum natural language processing"
+      authors: "Yao B, Tiwari P, Li Q"
+      venue: "Neural Networks"
+      year: 2025
+      url: "https://www.sciencedirect.com/science/article/abs/pii/S089360802400933X"

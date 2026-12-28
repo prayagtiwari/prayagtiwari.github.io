@@ -1,0 +1,42 @@
+{% assign profile_url = '/' | absolute_url %}
+{% assign profile_photo = site.author.avatar | prepend: '/images/' | absolute_url %}
+<meta property="og:type" content="profile">
+<meta property="og:image" content="{{ profile_photo | escape }}">
+<meta property="og:image:alt" content="{{ site.author.name | escape }}">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": {{ profile_url | jsonify }},
+  "name": {{ page.seo_title | jsonify }},
+  "description": {{ page.excerpt | jsonify }},
+  "mainEntity": {
+    "@type": "Person",
+    "@id": {{ profile_url | append: '#person' | jsonify }},
+    "name": {{ site.author.name | jsonify }},
+    "url": {{ profile_url | jsonify }},
+    "image": {{ profile_photo | jsonify }},
+    "jobTitle": {{ site.author.bio | jsonify }},
+    "worksFor": {
+      "@type": "CollegeOrUniversity",
+      "name": {{ site.author.employer | jsonify }},
+      "url": "https://www.hh.se/english.html"
+    },
+    "affiliation": {
+      "@type": "Organization",
+      "name": "National Centre for Text Mining",
+      "alternateName": "NaCTeM",
+      "url": "https://www.nactem.ac.uk/",
+      "parentOrganization": { "@type": "CollegeOrUniversity", "name": "University of Manchester" }
+    },
+    "knowsAbout": ["Machine learning", "Multimodal AI", "Computer vision", "Trustworthy AI", "Quantum machine learning"],
+    "sameAs": [
+      {{ site.author.employer_profile | jsonify }},
+      {{ site.author.orcid | jsonify }},
+      "https://scholar.google.com/citations?user=sDnmJ_YAAAAJ",
+      {{ site.author.github | prepend: 'https://github.com/' | jsonify }},
+      {{ site.author.linkedin | prepend: 'https://www.linkedin.com/in/' | jsonify }}
+    ]
+  }
+}
+</script>

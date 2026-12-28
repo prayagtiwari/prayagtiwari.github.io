@@ -27,3 +27,74 @@
     }
   }
 }
+
+/* Selected articles. Keep the title first and align venue labels across rows. */
+.page-home .selected-papers {
+  > li {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: .55rem 1.5rem;
+    align-items: start;
+    break-inside: avoid;
+  }
+
+  .paper-title {
+    display: block;
+    text-wrap: pretty;
+    color: var(--accent-dark);
+    font-weight: 650;
+    line-height: 1.5;
+    text-decoration: underline;
+    text-decoration-color: #b6d2d8;
+    text-underline-offset: .18em;
+
+    &:hover, &:focus { text-decoration-color: currentColor; }
+  }
+
+  .paper-info { line-height: 1.5; }
+  .paper-authors {
+    display: block;
+    margin-top: .35rem;
+    color: var(--muted);
+    font-size: .925rem;
+    line-height: 1.6;
+
+    strong { color: var(--ink); white-space: nowrap; }
+  }
+
+  .paper-meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    align-items: center;
+    max-width: 11rem;
+    gap: .4rem .8rem;
+    font-size: .875rem;
+    line-height: 1.45;
+    text-align: right;
+  }
+
+  .paper-resources { display: inline-flex; gap: .75rem; }
+
+  .paper-venue, .paper-oral {
+    padding: .2rem .55rem;
+    border-radius: .35rem;
+    background: #edf4f5;
+    color: #215768;
+    font-size: .8125rem;
+    font-weight: 700;
+    text-wrap: balance;
+  }
+
+  .paper-venue[data-venue="ICLR"] { background: #f3edfb; color: #64428c; }
+  .paper-venue[data-venue="ICML"] { background: #edf2ff; color: #344f99; }
+  .paper-venue[data-venue="NeurIPS"] { background: #e6f5ee; color: #196047; }
+  .paper-venue[data-venue="Preprint"] { background: #eef1f4; color: #485c69; }
+  .paper-oral { background: #fff1d9; color: #8a4c08; }
+
+  @media (max-width: 43em) {
+    > li { grid-template-columns: minmax(0, 1fr); }
+    .paper-meta { justify-content: flex-start; max-width: none; text-align: left; }
+    .paper-meta a { padding-block: .2rem; }
+  }
+}
