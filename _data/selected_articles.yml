@@ -1,5 +1,6 @@
 - heading: "Machine Learning, Computer Vision & Multimodal AI"
   id: large-language-models-computer-vision--multimodal-learning
+  tone: indigo
   papers:
     - title: "SAMLens: Canonical Quality Can Hide Negative-Point Reversal in Specialized Segment Anything Models"
       authors: "Chen H, Wang C, Ning X, Tiwari P"
@@ -14,6 +15,11 @@
       url: "https://openreview.net/forum?id=rq0YmhI2gJ"
       resources:
         Research note: "https://bmonikraj.github.io/blog/spectral-graph-merging/"
+    - title: "Diagonal State Space Models Are Rational Dictionaries: Closed-Form Orthogonalization Removes Kernel-Bank Collapse"
+      authors: "Liu X, Liu J, Gao J, Wu Y, Wang C, Tiwari P, Zhang L, Xu M"
+      venue: "AAAI"
+      year: 2027
+      url: "https://arxiv.org/abs/2612.21828"
     - title: "Spectral-Progressive Thought Flow for Lightweight Multimodal Reasoning"
       alias: "SpecFlow"
       authors: "Shen Y, Yang Z, Bi Q, Wang C, Wang S, Huang JH, Floros G, Tiwari P, Pathania A"
@@ -41,6 +47,7 @@
 
 - heading: "Graph Neural Networks"
   id: graph-neural-networks
+  tone: violet
   papers:
     - title: "Streaming Video Crime Anticipation with Spatio-Temporal Causal Reasoning"
       authors: "Wang Y, Gu Z, Mao K, Shao M, Xu M, Tiwari P, Shao J, Zhao Q"
@@ -61,6 +68,7 @@
 
 - heading: "Healthcare & Bioinformatics"
   id: healthcare--bioinformatics
+  tone: green
   papers:
     - title: "NurValues: Real-World Nursing Values Evaluation for Large Language Models in Clinical Context"
       authors: "Yao B, Li Q, Zhang Y, Yang S, Zhang B, Tiwari P, Qin J"
@@ -85,6 +93,7 @@
 
 - heading: "Quantum Machine Learning"
   id: quantum-machine-learning
+  tone: amber
   papers:
     - title: "Generative Replay Mitigates Sample Starvation in Quantum Architecture Search"
       authors: "Kundu A, Jaiswal AK, Feld S, Tiwari P"

@@ -1,5 +1,5 @@
 {% for group in site.data.selected_articles %}
-<h3 id="{{ group.id }}">{{ group.heading | escape }}</h3>
+<h3 class="paper-topic" data-tone="{{ group.tone | escape }}" id="{{ group.id }}">{{ group.heading | escape }}</h3>
 <ul class="selected-papers" role="list">
   {% for paper in group.papers %}
   <li>

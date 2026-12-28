@@ -28,6 +28,26 @@
   }
 }
 
+/* Selected article topics */
+.page-home .archive__content .paper-topic {
+  margin: 2rem 0 .25rem;
+  padding: .65rem .95rem;
+  border-left: .25rem solid;
+  border-radius: .25rem .55rem .55rem .25rem;
+  font-size: 1.15rem;
+  line-height: 1.4;
+  text-wrap: balance;
+  break-after: avoid;
+
+  &[data-tone="indigo"] { border-color: #5770bb; background: #edf2ff; color: #303f88; }
+  &[data-tone="violet"] { border-color: #9364bb; background: #f4eefa; color: #613883; }
+  &[data-tone="green"]  { border-color: #32916c; background: #e8f6ef; color: #175c43; }
+  &[data-tone="amber"]  { border-color: #c5862c; background: #fff4e2; color: #824807; }
+}
+
+.page-home #selected-articles + .paper-topic { margin-top: 1.25rem; }
+.page-home .paper-topic + .selected-papers { margin-top: 0; }
+
 /* Selected articles. Keep the title first and align venue labels across rows. */
 .page-home .selected-papers {
   > li {
