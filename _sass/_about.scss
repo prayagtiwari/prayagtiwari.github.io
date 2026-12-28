@@ -28,6 +28,55 @@
   }
 }
 
+/* Each date heads one list of announcements. */
+.page-home .news-year {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+
+  h3, ul {
+    margin: 0;
+    padding: .9rem 0;
+    border-top: 1px solid var(--line);
+    &:first-of-type { border: 0; padding-top: .35rem; }
+  }
+
+  h3 { padding-right: 1.3rem; }
+  time {
+    display: block;
+    padding: .23rem .55rem;
+    border-radius: .35rem;
+    background: #edf4f5;
+    color: var(--accent-dark);
+    font-size: .85rem;
+    font-weight: 700;
+    line-height: 1.45;
+    text-align: center;
+    white-space: nowrap;
+  }
+
+  ul { list-style: none; }
+  li {
+    position: relative;
+    margin: 0;
+    padding-left: 1.85rem;
+    font-size: 1rem;
+    line-height: 1.65;
+    text-wrap: pretty;
+    break-inside: avoid;
+  }
+  li + li { margin-top: .65rem; }
+  .site-icon-wrap { position: absolute; top: 0; left: 0; }
+  .site-icon--talk { --icon-color: #7a4994; }
+  .site-icon--service, .site-icon--book { --icon-color: #247353; }
+
+  @media (max-width: 43em) {
+    display: block;
+    h3 { padding: .85rem 0 .5rem; }
+    time { display: inline-block; }
+    ul, ul:first-of-type { padding: 0 0 .85rem; border: 0; }
+  }
+}
+
 /* Selected article topics */
 .page-home .archive__content .paper-topic {
   margin: 2rem 0 .25rem;

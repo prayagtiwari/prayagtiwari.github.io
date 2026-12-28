@@ -44,28 +44,62 @@ Our **[Multimodal AI Lab]({{ '/people/' | relative_url }})** studies how AI mode
 
 ## News
 
-### 2026
+<div class="news-year" id="2026" markdown="1">
 
-- {% include site-icon.html name="news" %} **[Dec 2026]** 5 papers accepted at **[ICLR 2027]({{ '/publications/' | relative_url }}?q=ICLR%202027#conference-proceedings)** ([SAMLens](https://openreview.net/forum?id=MpUPrJw5aI), [SGM](https://openreview.net/forum?id=rq0YmhI2gJ), [SIMPLE](https://openreview.net/forum?id=6INfgJbusG), [Concordia](https://openreview.net/forum?id=GBn937E0mq), and [BeamScene](https://openreview.net/forum?id=hDLLRkfOGI)).
-- {% include site-icon.html name="news" %} **[Dec 2026]** My [2025–2027 research highlights]({{ '/publications/' | relative_url }}#research-highlights) bring together **32 papers from leading AI and machine learning conferences**.
-- {% include site-icon.html name="news" %} **[Dec 2026]** 1 paper accepted at **AAAI 2027** ([arXiv](https://arxiv.org/abs/2612.21828)).
-- {% include site-icon.html name="news" %} **[Nov 2026]** Our **GenQAS** research on quantum circuit design was featured in **[Primary](https://theprimary.com/science/2026-11-30/genqas-compact-quantum-circuits)**.
-- {% include site-icon.html name="news" %} **[Oct 2026]** Gave an invited talk, *[Can We Trust LLMs in Finance?](https://prayagtiwari.github.io/files/CanWeTrustLLMsInFinance.pdf)*, at the **FinNLP-2026 Workshop, EMNLP 2026** (Budapest, Hungary).
-- {% include site-icon.html name="news" %} **[Oct 2026]** Serving as an Area Chair for **[ICML 2027](https://icml.cc/Conferences/FutureMeetings)**.
-- {% include site-icon.html name="news" %} **[Sep 2026]** 2 papers accepted at **NeurIPS 2026**: [GeoSym127K](https://openreview.net/forum?id=NO4INpEpCi) (Oral), [Noisy-Label Learning](https://openreview.net/forum?id=ahmoHHobId).
-- {% include site-icon.html name="news" %} **[Sep 2026]** Serving as an Area Chair for **[AISTATS 2027](https://virtual.aistats.org/Conferences/2027/CallForPapers)** & **[ACL ARR 2027](https://aclrollingreview.org/cfp)**.
-- {% include site-icon.html name="news" %} **[Aug 2026]** Serving as an Area Chair for **[ICLR 2027](https://iclr.cc/Conferences/2027/index.html)**.
-- {% include site-icon.html name="news" %} **[Aug 2026]** Joined the editorial board of **[Quantum Machine Intelligence](https://link.springer.com/journal/42484/editorial-board)** as an Associate Editor.
-- {% include site-icon.html name="news" %} **[Jun 2026]** Serving as an Area Chair for **[AAAI 2027](https://aaai.org/conference/aaai/aaai-27/)**.
-- {% include site-icon.html name="news" %} **[May 2026]** 5 papers accepted at **ICML 2026**: [SCC](https://openreview.net/forum?id=TM7PjLDZTr), [SpecFlow](https://openreview.net/forum?id=g2yb3LhW4L), [S-SPPO](https://openreview.net/forum?id=uVZUAKrA1t), [DPR-Net](https://openreview.net/forum?id=EdzZDEjpQe) and [TopAdapter](https://openreview.net/forum?id=aml4ddsbKL).
-- {% include site-icon.html name="news" %} **[Apr 2026]** Serving as an Area Chair for **[NeurIPS 2026](https://neurips.cc/)**.
-- {% include site-icon.html name="news" %} **[Apr 2026]** 5 papers accepted at **[ACL 2026]({{ '/publications/' | relative_url }}?q=ACL%202026#conference-proceedings)**.
-- {% include site-icon.html name="news" %} **[Apr 2026]** Ranked 37th nationally among computer science researchers by **[Research.com](https://research.com/u/prayag-tiwari)**.
-- {% include site-icon.html name="news" %} **[Mar 2026]** Gave an invited talk, *[Financial Misinformation Detection: Benchmarks, Bias & the Challenge of Reliable AI in Finance](https://prayagtiwari.github.io/files/Financial_Misinformation_Detection.pdf)*, at **Morgan Stanley**.
-- {% include site-icon.html name="news" %} **[Feb 2026]** 1 paper accepted at **[CVPR 2026](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Streaming_Video_Crime_Anticipation_with_Spatio-Temporal_Causal_Reasoning_CVPR_2026_paper.html)**.
-- {% include site-icon.html name="news" %} **[Feb 2026]** Joined **[Transactions on Machine Learning Research (TMLR)](https://jmlr.org/tmlr/editorial-board.html)** as an Action Editor.
-- {% include site-icon.html name="news" %} **[Jan 2026]** 2 papers accepted at **ICLR 2026**: [DARE](https://openreview.net/forum?id=BQASoLmREU) and [NurValues](https://openreview.net/forum?id=ZTAvANYFL5).
-- {% include site-icon.html name="news" %} **[Jan 2026]** Served as the faculty opponent for the PhD thesis *[Product Recognition with OCR Text](https://www.diva-portal.org/smash/record.jsf?pid=diva2%3A2021302&dswid=-6364)* at the **University of Skövde**, Sweden.
+<h3><time datetime="2026-12">Dec 2026</time></h3>
+
+- {% include site-icon.html name="article" %} 5 papers accepted at **[ICLR&nbsp;2027]({{ '/publications/' | relative_url }}?q=ICLR%202027#conference-proceedings)** ([SAMLens](https://openreview.net/forum?id=MpUPrJw5aI), [SGM](https://openreview.net/forum?id=rq0YmhI2gJ), [SIMPLE](https://openreview.net/forum?id=6INfgJbusG), [Concordia](https://openreview.net/forum?id=GBn937E0mq), and [BeamScene](https://openreview.net/forum?id=hDLLRkfOGI)).
+- {% include site-icon.html name="news" %} My [2025–2027 research highlights]({{ '/publications/' | relative_url }}#research-highlights) bring together **32 papers from leading AI and machine learning conferences**.
+- {% include site-icon.html name="article" %} 1 paper accepted at **AAAI&nbsp;2027** ([arXiv](https://arxiv.org/abs/2612.21828)).
+
+<h3><time datetime="2026-11">Nov 2026</time></h3>
+
+- {% include site-icon.html name="news" %} Our **GenQAS** research on quantum circuit design was featured in **[Primary](https://theprimary.com/science/2026-11-30/genqas-compact-quantum-circuits)**.
+
+<h3><time datetime="2026-10">Oct 2026</time></h3>
+
+- {% include site-icon.html name="talk" %} Gave an invited talk, *[Can We Trust LLMs in Finance?](https://prayagtiwari.github.io/files/CanWeTrustLLMsInFinance.pdf)*, at the **FinNLP-2026 Workshop, EMNLP&nbsp;2026** (Budapest, Hungary).
+- {% include site-icon.html name="service" %} Serving as an Area Chair for **[ICML&nbsp;2027](https://icml.cc/Conferences/FutureMeetings)**.
+
+<h3><time datetime="2026-09">Sep 2026</time></h3>
+
+- {% include site-icon.html name="article" %} 2 papers accepted at **NeurIPS&nbsp;2026**: [GeoSym127K](https://openreview.net/forum?id=NO4INpEpCi) (Oral), [Noisy-Label Learning](https://openreview.net/forum?id=ahmoHHobId).
+- {% include site-icon.html name="service" %} Serving as an Area Chair for **[AISTATS&nbsp;2027](https://virtual.aistats.org/Conferences/2027/CallForPapers)** & **[ACL ARR&nbsp;2027](https://aclrollingreview.org/cfp)**.
+
+<h3><time datetime="2026-08">Aug 2026</time></h3>
+
+- {% include site-icon.html name="service" %} Serving as an Area Chair for **[ICLR&nbsp;2027](https://iclr.cc/Conferences/2027/index.html)**.
+- {% include site-icon.html name="book" %} Joined the editorial board of **[Quantum Machine Intelligence](https://link.springer.com/journal/42484/editorial-board)** as an Associate Editor.
+
+<h3><time datetime="2026-06">Jun 2026</time></h3>
+
+- {% include site-icon.html name="service" %} Serving as an Area Chair for **[AAAI&nbsp;2027](https://aaai.org/conference/aaai/aaai-27/)**.
+
+<h3><time datetime="2026-05">May 2026</time></h3>
+
+- {% include site-icon.html name="article" %} 5 papers accepted at **ICML&nbsp;2026**: [SCC](https://openreview.net/forum?id=TM7PjLDZTr), [SpecFlow](https://openreview.net/forum?id=g2yb3LhW4L), [S-SPPO](https://openreview.net/forum?id=uVZUAKrA1t), [DPR-Net](https://openreview.net/forum?id=EdzZDEjpQe) and [TopAdapter](https://openreview.net/forum?id=aml4ddsbKL).
+
+<h3><time datetime="2026-04">Apr 2026</time></h3>
+
+- {% include site-icon.html name="service" %} Serving as an Area Chair for **[NeurIPS&nbsp;2026](https://neurips.cc/)**.
+- {% include site-icon.html name="article" %} 5 papers accepted at **[ACL&nbsp;2026]({{ '/publications/' | relative_url }}?q=ACL%202026#conference-proceedings)**.
+- {% include site-icon.html name="news" %} Ranked 37th nationally among computer science researchers by **[Research.com](https://research.com/u/prayag-tiwari)**.
+
+<h3><time datetime="2026-03">Mar 2026</time></h3>
+
+- {% include site-icon.html name="talk" %} Gave an invited talk, *[Financial Misinformation Detection: Benchmarks, Bias & the Challenge of Reliable AI in Finance](https://prayagtiwari.github.io/files/Financial_Misinformation_Detection.pdf)*, at **Morgan Stanley**.
+
+<h3><time datetime="2026-02">Feb 2026</time></h3>
+
+- {% include site-icon.html name="article" %} 1 paper accepted at **[CVPR&nbsp;2026](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Streaming_Video_Crime_Anticipation_with_Spatio-Temporal_Causal_Reasoning_CVPR_2026_paper.html)**.
+- {% include site-icon.html name="book" %} Joined **[Transactions on Machine Learning Research (TMLR)](https://jmlr.org/tmlr/editorial-board.html)** as an Action Editor.
+
+<h3><time datetime="2026-01">Jan 2026</time></h3>
+
+- {% include site-icon.html name="article" %} 2 papers accepted at **ICLR&nbsp;2026**: [DARE](https://openreview.net/forum?id=BQASoLmREU) and [NurValues](https://openreview.net/forum?id=ZTAvANYFL5).
+- {% include site-icon.html name="service" %} Served as the faculty opponent for the PhD thesis *[Product Recognition with OCR Text](https://www.diva-portal.org/smash/record.jsf?pid=diva2%3A2021302&dswid=-6364)* at the **University of Skövde**, Sweden.
+
+</div>
 
 <details markdown="1">
   <summary>Old News (2023–2025)</summary>
