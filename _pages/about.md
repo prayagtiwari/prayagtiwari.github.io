@@ -125,10 +125,6 @@ Our **[Multimodal AI Lab]({{ '/people/' | relative_url }})** studies how AI mode
 - {% include site-icon.html name="article" %} 2 papers accepted by **ICML&nbsp;2025** ([DyPolySeg](https://openreview.net/forum?id=BGDSSSJWot), [Invariance-Enhanced Protein GCL](https://openreview.net/forum?id=g2hucDbOJt&noteId=Q8e14paM1i)).
 - {% include site-icon.html name="service" %} ICDM Workshop Organizer: [Graph-Augmented LLMs (GaLM): Bridging Language and Structured Knowledge, ICDM&nbsp;2025](https://iitbhu.ac.in/cf/jcsic/activities/workshops/GaLM).
 
-<h3><time datetime="2025-04">Apr 2025</time></h3>
-
-- {% include site-icon.html name="service" %} ~~IEEE Quantum Week Workshop Organizer: [Quantum Computing and Reinforcement Learning, 2025](https://2025.qcrl.io).~~
-
 <h3><time datetime="2025-02">Feb 2025</time></h3>
 
 - {% include site-icon.html name="article" %} 1 paper accepted by [CVPR&nbsp;2025](https://openaccess.thecvf.com/content/CVPR2025/html/Wang_Point_Clouds_Meets_Physics_Dynamic_Acoustic_Field_Fitting_Network_for_CVPR_2025_paper.html).
@@ -137,7 +133,6 @@ Our **[Multimodal AI Lab]({{ '/people/' | relative_url }})** studies how AI mode
 
 - {% include site-icon.html name="article" %} 1 paper accepted by [NAACL&nbsp;2025](https://aclanthology.org/2025.naacl-long.381/).
 - {% include site-icon.html name="article" %} 3 papers accepted by **WWW&nbsp;2025** ([paper 1](https://dl.acm.org/doi/10.1145/3701716.3715528), [paper 2](https://dl.acm.org/doi/10.1145/3701716.3715518), [paper 3](https://dl.acm.org/doi/10.1145/3701716.3717752)).
-- {% include site-icon.html name="service" %} ~~Workshop Organizer: [Quantum Machine Learning for Communication Networks, ICCCN&nbsp;2025](https://sites.google.com/view/qml-icccn2025/home).~~
 - {% include site-icon.html name="book" %} Joined the Editorial Board as **Associate Editor** of [IEEE Transactions on Fuzzy Systems](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=91).
 
 </div>
@@ -149,7 +144,6 @@ Our **[Multimodal AI Lab]({{ '/people/' | relative_url }})** studies how AI mode
 - {% include site-icon.html name="talk" %} Tutorial accepted on [Quantum Machine Intelligence and Fuzzy Learning, FUZZ-IEEE&nbsp;2025](https://sites.google.com/view/qmi-fuzz-ieee-2025/home).
 - {% include site-icon.html name="article" %} 1 paper accepted by [ICASSP&nbsp;2025](https://ieeexplore.ieee.org/abstract/document/10888912/).
 - {% include site-icon.html name="article" %} 1 paper accepted by [AAAI&nbsp;2025](https://ojs.aaai.org/index.php/AAAI/article/view/32810).
-- {% include site-icon.html name="service" %} ~~Special Session: [Quantum Machine Learning Algorithms and Applications, IJCNN&nbsp;2025](https://sites.google.com/view/qml-ijcnn-2025/home).~~
 
 <h3><time datetime="2024-10">Oct 2024</time></h3>
 
@@ -158,7 +152,6 @@ Our **[Multimodal AI Lab]({{ '/people/' | relative_url }})** studies how AI mode
 <h3><time datetime="2024-09">Sep 2024</time></h3>
 
 - {% include site-icon.html name="article" %} 1 paper accepted by [npj Biomedical Innovations](https://www.nature.com/articles/s44385-024-00003-9).
-- {% include site-icon.html name="news" %} ~~Hiring PhD Candidate in Multimodal Large Language Models (LLM) for Healthcare at Halmstad University, Sweden.~~
 - {% include site-icon.html name="news" %} Promoted to **Associate Professor (Docent)** at Halmstad University, Sweden.
 
 <h3><time datetime="2024-07">Jul 2024</time></h3>
