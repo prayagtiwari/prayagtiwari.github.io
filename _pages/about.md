@@ -47,7 +47,7 @@ Our **[Multimodal AI Lab]({{ '/people/' | relative_url }})** studies how AI mode
 ### 2026
 
 - {% include site-icon.html name="news" %} **[Dec 2026]** 5 papers accepted at **[ICLR 2027]({{ '/publications/' | relative_url }}?q=ICLR%202027#conference-proceedings)** ([SAMLens](https://openreview.net/forum?id=MpUPrJw5aI), [SGM](https://openreview.net/forum?id=rq0YmhI2gJ), [SIMPLE](https://openreview.net/forum?id=6INfgJbusG), [Concordia](https://openreview.net/forum?id=GBn937E0mq), and [BeamScene](https://openreview.net/forum?id=hDLLRkfOGI)).
-- {% include site-icon.html name="news" %} **[Dec 2026]** With the latest ICLR and AAAI acceptances, my [2025–2027 research highlights]({{ '/publications/' | relative_url }}#research-highlights) now cover **32 papers at leading AI and machine learning conferences**.
+- {% include site-icon.html name="news" %} **[Dec 2026]** My [2025–2027 research highlights]({{ '/publications/' | relative_url }}#research-highlights) bring together **32 papers from leading AI and machine learning conferences**.
 - {% include site-icon.html name="news" %} **[Dec 2026]** 1 paper accepted at **AAAI 2027** ([arXiv](https://arxiv.org/abs/2612.21828)).
 - {% include site-icon.html name="news" %} **[Nov 2026]** Our **GenQAS** research on quantum circuit design was featured in **[Primary](https://theprimary.com/science/2026-11-30/genqas-compact-quantum-circuits)**.
 - {% include site-icon.html name="news" %} **[Oct 2026]** Gave an invited talk, *[Can We Trust LLMs in Finance?](https://prayagtiwari.github.io/files/CanWeTrustLLMsInFinance.pdf)*, at the **FinNLP-2026 Workshop, EMNLP 2026** (Budapest, Hungary).
