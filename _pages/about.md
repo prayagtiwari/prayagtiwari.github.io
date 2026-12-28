@@ -101,45 +101,96 @@ Our **[Multimodal AI Lab]({{ '/people/' | relative_url }})** studies how AI mode
 
 </div>
 
-<details markdown="1">
+<details class="news-archive" markdown="1">
   <summary>Old News (2023–2025)</summary>
 
-### 2025
+<div class="news-year" id="2025" markdown="1">
 
-- {% include site-icon.html name="news" %} **[Nov 2025]** 1 paper accepted at **[Nature Communications](https://www.nature.com/articles/s41467-025-66915-1)**.
-- {% include site-icon.html name="news" %} **[Nov 2025]** 2 papers accepted at **[AAAI 2026](https://ojs.aaai.org/index.php/AAAI/article/view/37929)**, including [1 Oral](https://ojs.aaai.org/index.php/AAAI/article/view/37096).
-- {% include site-icon.html name="news" %} **[Sep 2025]** 1 paper accepted at **[NeurIPS 2025](https://openreview.net/forum?id=r8zHRmM4uE)**.
-- {% include site-icon.html name="news" %} **[Sep 2025]** Serving as an Area Chair in [ICLR 2026](https://iclr.cc/Conferences/2026) & [AAAI 2026](https://aaai.org/conference/aaai/aaai-26/).
-- {% include site-icon.html name="news" %} **[Jul 2025]** 1 paper accepted by [ACM MM 2025](https://dl.acm.org/doi/10.1145/3746027.3755005).
-- {% include site-icon.html name="news" %} **[May 2025]** 2 papers accepted by **ICML 2025** ([DyPolySeg](https://openreview.net/forum?id=BGDSSSJWot), [Invariance-Enhanced Protein GCL](https://openreview.net/forum?id=g2hucDbOJt&noteId=Q8e14paM1i)).
-- {% include site-icon.html name="news" %} **[May 2025]** ICDM Workshop Organizer: [Graph-Augmented LLMs (GaLM): Bridging Language and Structured Knowledge, ICDM 2025](https://iitbhu.ac.in/cf/jcsic/activities/workshops/GaLM).
-- {% include site-icon.html name="news" %} ~~**[Apr 2025]** IEEE Quantum Week Workshop Organizer: [Quantum Computing and Reinforcement Learning, 2025](https://2025.qcrl.io).~~
-- {% include site-icon.html name="news" %} **[Feb 2025]** 1 paper accepted by [CVPR 2025](https://openaccess.thecvf.com/content/CVPR2025/html/Wang_Point_Clouds_Meets_Physics_Dynamic_Acoustic_Field_Fitting_Network_for_CVPR_2025_paper.html).
-- {% include site-icon.html name="news" %} **[Jan 2025]** 1 paper accepted by [NAACL 2025](https://aclanthology.org/2025.naacl-long.381/).
-- {% include site-icon.html name="news" %} **[Jan 2025]** 3 papers accepted by **WWW 2025** ([paper 1](https://dl.acm.org/doi/10.1145/3701716.3715528), [paper 2](https://dl.acm.org/doi/10.1145/3701716.3715518), [paper 3](https://dl.acm.org/doi/10.1145/3701716.3717752)).
-- {% include site-icon.html name="news" %} ~~**[Jan 2025]** Workshop Organizer: [Quantum Machine Learning for Communication Networks, ICCCN 2025](https://sites.google.com/view/qml-icccn2025/home).~~
-- {% include site-icon.html name="news" %} **[Jan 2025]** Joined the Editorial Board as **Associate Editor** of [IEEE Transactions on Fuzzy Systems](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=91).
+<h3 id="section"><time datetime="2025-11">Nov 2025</time></h3>
 
-### 2024
+- {% include site-icon.html name="article" %} 1 paper accepted at **[Nature Communications](https://www.nature.com/articles/s41467-025-66915-1)**.
+- {% include site-icon.html name="article" %} 2 papers accepted at **[AAAI&nbsp;2026](https://ojs.aaai.org/index.php/AAAI/article/view/37929)**, including [1 Oral](https://ojs.aaai.org/index.php/AAAI/article/view/37096).
 
-- {% include site-icon.html name="news" %} **[Dec 2024]** Tutorial accepted on [Quantum Machine Intelligence and Fuzzy Learning, FUZZ-IEEE 2025](https://sites.google.com/view/qmi-fuzz-ieee-2025/home).
-- {% include site-icon.html name="news" %} **[Dec 2024]** 1 paper accepted by [ICASSP 2025](https://ieeexplore.ieee.org/abstract/document/10888912/).
-- {% include site-icon.html name="news" %} **[Dec 2024]** 1 paper accepted by [AAAI 2025](https://ojs.aaai.org/index.php/AAAI/article/view/32810).
-- {% include site-icon.html name="news" %} ~~**[Dec 2024]** Special Session: [Quantum Machine Learning Algorithms and Applications, IJCNN 2025](https://sites.google.com/view/qml-ijcnn-2025/home).~~
-- {% include site-icon.html name="news" %} **[Oct 2024]** 1 paper accepted by [TMLR](https://openreview.net/forum?id=SgxeJW4DGk).
-- {% include site-icon.html name="news" %} **[Sep 2024]** 1 paper accepted by [npj Biomedical Innovations](https://www.nature.com/articles/s44385-024-00003-9).
-- {% include site-icon.html name="news" %} ~~**[Sep 2024]** Hiring PhD Candidate in Multimodal Large Language Models (LLM) for Healthcare at Halmstad University, Sweden.~~
-- {% include site-icon.html name="news" %} **[Sep 2024]** Promoted to **Associate Professor (Docent)** at Halmstad University, Sweden.
-- {% include site-icon.html name="news" %} **[Jul 2024]** 1 paper accepted by [CIKM 2024](https://dl.acm.org/doi/10.1145/3627673.3679775).
-- {% include site-icon.html name="news" %} **[Jul 2024]** 2 papers accepted by TMLR ([paper 1](https://openreview.net/forum?id=LNvbgBFPMt), [paper 2](https://openreview.net/forum?id=LCPzaR9mML)).
-- {% include site-icon.html name="news" %} **[May 2024]** 2 papers accepted by [IEEE TNNLS](https://ieeexplore.ieee.org/document/10589693) & [IEEE TFS](https://ieeexplore.ieee.org/document/10572363).
-- {% include site-icon.html name="news" %} **[Feb 2024]** Promoted to **Senior Lecturer** at Halmstad University, Sweden.
-- {% include site-icon.html name="news" %} **[Jan 2024]** Joined the Editorial Board as **Associate Editor** of [Neural Networks, Elsevier](https://www.sciencedirect.com/journal/neural-networks/about/editorial-board).
+<h3><time datetime="2025-09">Sep 2025</time></h3>
 
-### 2023
+- {% include site-icon.html name="article" %} 1 paper accepted at **[NeurIPS&nbsp;2025](https://openreview.net/forum?id=r8zHRmM4uE)**.
+- {% include site-icon.html name="service" %} Serving as an Area Chair in [ICLR&nbsp;2026](https://iclr.cc/Conferences/2026) & [AAAI&nbsp;2026](https://aaai.org/conference/aaai/aaai-26/).
 
-- {% include site-icon.html name="news" %} **[Nov 2023]** Joined the Editorial Board as **Associate Editor** of [Alexandria Engineering Journal, Elsevier](https://www.sciencedirect.com/journal/alexandria-engineering-journal/about/editorial-board).
-- {% include site-icon.html name="news" %} **[May 2023]** 1 paper accepted by [ACL 2023](https://aclanthology.org/2023.acl-long.419/).
+<h3><time datetime="2025-07">Jul 2025</time></h3>
+
+- {% include site-icon.html name="article" %} 1 paper accepted by [ACM MM&nbsp;2025](https://dl.acm.org/doi/10.1145/3746027.3755005).
+
+<h3><time datetime="2025-05">May 2025</time></h3>
+
+- {% include site-icon.html name="article" %} 2 papers accepted by **ICML&nbsp;2025** ([DyPolySeg](https://openreview.net/forum?id=BGDSSSJWot), [Invariance-Enhanced Protein GCL](https://openreview.net/forum?id=g2hucDbOJt&noteId=Q8e14paM1i)).
+- {% include site-icon.html name="service" %} ICDM Workshop Organizer: [Graph-Augmented LLMs (GaLM): Bridging Language and Structured Knowledge, ICDM&nbsp;2025](https://iitbhu.ac.in/cf/jcsic/activities/workshops/GaLM).
+
+<h3><time datetime="2025-04">Apr 2025</time></h3>
+
+- {% include site-icon.html name="service" %} ~~IEEE Quantum Week Workshop Organizer: [Quantum Computing and Reinforcement Learning, 2025](https://2025.qcrl.io).~~
+
+<h3><time datetime="2025-02">Feb 2025</time></h3>
+
+- {% include site-icon.html name="article" %} 1 paper accepted by [CVPR&nbsp;2025](https://openaccess.thecvf.com/content/CVPR2025/html/Wang_Point_Clouds_Meets_Physics_Dynamic_Acoustic_Field_Fitting_Network_for_CVPR_2025_paper.html).
+
+<h3><time datetime="2025-01">Jan 2025</time></h3>
+
+- {% include site-icon.html name="article" %} 1 paper accepted by [NAACL&nbsp;2025](https://aclanthology.org/2025.naacl-long.381/).
+- {% include site-icon.html name="article" %} 3 papers accepted by **WWW&nbsp;2025** ([paper 1](https://dl.acm.org/doi/10.1145/3701716.3715528), [paper 2](https://dl.acm.org/doi/10.1145/3701716.3715518), [paper 3](https://dl.acm.org/doi/10.1145/3701716.3717752)).
+- {% include site-icon.html name="service" %} ~~Workshop Organizer: [Quantum Machine Learning for Communication Networks, ICCCN&nbsp;2025](https://sites.google.com/view/qml-icccn2025/home).~~
+- {% include site-icon.html name="book" %} Joined the Editorial Board as **Associate Editor** of [IEEE Transactions on Fuzzy Systems](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=91).
+
+</div>
+
+<div class="news-year" id="2024" markdown="1">
+
+<h3 id="section-1"><time datetime="2024-12">Dec 2024</time></h3>
+
+- {% include site-icon.html name="talk" %} Tutorial accepted on [Quantum Machine Intelligence and Fuzzy Learning, FUZZ-IEEE&nbsp;2025](https://sites.google.com/view/qmi-fuzz-ieee-2025/home).
+- {% include site-icon.html name="article" %} 1 paper accepted by [ICASSP&nbsp;2025](https://ieeexplore.ieee.org/abstract/document/10888912/).
+- {% include site-icon.html name="article" %} 1 paper accepted by [AAAI&nbsp;2025](https://ojs.aaai.org/index.php/AAAI/article/view/32810).
+- {% include site-icon.html name="service" %} ~~Special Session: [Quantum Machine Learning Algorithms and Applications, IJCNN&nbsp;2025](https://sites.google.com/view/qml-ijcnn-2025/home).~~
+
+<h3><time datetime="2024-10">Oct 2024</time></h3>
+
+- {% include site-icon.html name="article" %} 1 paper accepted by [TMLR](https://openreview.net/forum?id=SgxeJW4DGk).
+
+<h3><time datetime="2024-09">Sep 2024</time></h3>
+
+- {% include site-icon.html name="article" %} 1 paper accepted by [npj Biomedical Innovations](https://www.nature.com/articles/s44385-024-00003-9).
+- {% include site-icon.html name="news" %} ~~Hiring PhD Candidate in Multimodal Large Language Models (LLM) for Healthcare at Halmstad University, Sweden.~~
+- {% include site-icon.html name="news" %} Promoted to **Associate Professor (Docent)** at Halmstad University, Sweden.
+
+<h3><time datetime="2024-07">Jul 2024</time></h3>
+
+- {% include site-icon.html name="article" %} 1 paper accepted by [CIKM&nbsp;2024](https://dl.acm.org/doi/10.1145/3627673.3679775).
+- {% include site-icon.html name="article" %} 2 papers accepted by TMLR ([paper 1](https://openreview.net/forum?id=LNvbgBFPMt), [paper 2](https://openreview.net/forum?id=LCPzaR9mML)).
+
+<h3><time datetime="2024-05">May 2024</time></h3>
+
+- {% include site-icon.html name="article" %} 2 papers accepted by [IEEE TNNLS](https://ieeexplore.ieee.org/document/10589693) & [IEEE TFS](https://ieeexplore.ieee.org/document/10572363).
+
+<h3><time datetime="2024-02">Feb 2024</time></h3>
+
+- {% include site-icon.html name="news" %} Promoted to **Senior Lecturer** at Halmstad University, Sweden.
+
+<h3><time datetime="2024-01">Jan 2024</time></h3>
+
+- {% include site-icon.html name="book" %} Joined the Editorial Board as **Associate Editor** of [Neural Networks, Elsevier](https://www.sciencedirect.com/journal/neural-networks/about/editorial-board).
+
+</div>
+
+<div class="news-year" id="2023" markdown="1">
+
+<h3 id="section-2"><time datetime="2023-11">Nov 2023</time></h3>
+
+- {% include site-icon.html name="book" %} Joined the Editorial Board as **Associate Editor** of [Alexandria Engineering Journal, Elsevier](https://www.sciencedirect.com/journal/alexandria-engineering-journal/about/editorial-board).
+
+<h3><time datetime="2023-05">May 2023</time></h3>
+
+- {% include site-icon.html name="article" %} 1 paper accepted by [ACL&nbsp;2023](https://aclanthology.org/2023.acl-long.419/).
+
+</div>
 
 </details>
 

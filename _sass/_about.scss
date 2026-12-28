@@ -77,6 +77,15 @@
   }
 }
 
+.page-home .news-archive[open] {
+  background: #fff;
+
+  .news-year + .news-year {
+    border-top: 2px solid var(--line);
+    padding-top: .6rem;
+  }
+}
+
 /* Selected article topics */
 .page-home .archive__content .paper-topic {
   margin: 2rem 0 .25rem;
