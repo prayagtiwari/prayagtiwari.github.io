@@ -77,10 +77,13 @@
   "use strict";
   var content = document.querySelector(".page-publications .archive__content > div");
   if (!content) return;
-  var highlights = content.querySelector("details > #research-highlights-2025-2026");
+  var highlights = content.querySelector("details#research-highlights");
   if (highlights) {
     function openLinkedHighlights() {
-      if (window.location.hash === "#" + highlights.id) highlights.parentElement.open = true;
+      // Older links point to the original 2025–2026 summary inside the panel.
+      if (window.location.hash === "#" + highlights.id || window.location.hash === "#research-highlights-2025-2026") {
+        highlights.open = true;
+      }
     }
     window.addEventListener("hashchange", openLinkedHighlights);
     openLinkedHighlights();
