@@ -220,16 +220,16 @@ html { font-size: 16px; scroll-padding-top: 1.5rem; }
 .publication-search-row button:disabled { color: var(--muted); cursor: default; }
 .archive__content .publication-help { margin: .6rem 0 0; color: var(--muted); font-size: .875rem; line-height: 1.6; }
 #publication-topic-label { margin-top: 1rem; }
-.publication-topics { display: flex; flex-wrap: wrap; gap: .45rem; }
+.publication-topics { display: flex; flex-wrap: wrap; gap: .35rem; }
 .publication-topics button {
   min-height: 36px;
-  padding: .35rem .7rem;
+  padding: .35rem .43rem;
   border: 1px solid #cadde2;
   border-radius: 2rem;
   background: #fff;
   color: var(--accent-dark);
   font: inherit;
-  font-size: .85rem;
+  font-size: .8125rem;
   font-weight: 600;
   line-height: 1.4;
   cursor: pointer;

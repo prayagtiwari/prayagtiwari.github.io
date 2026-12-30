@@ -149,9 +149,11 @@
 
   var topics = [
     ["", "All topics"], ["machine-learning", "Machine Learning"], ["llms", "LLMs"],
-    ["computer-vision", "Computer Vision"], ["multimodal-ai", "Multimodal AI"],
-    ["graph-learning", "Graph Learning"], ["nlp", "NLP"], ["trustworthy-ai", "Trustworthy AI"],
-    ["healthcare", "Healthcare & Bioinformatics"], ["quantum", "Quantum"], ["systems", "Systems & IoT"]
+    ["agentic-systems", "Agentic Systems"], ["multimodal-ai", "Multimodal AI"],
+    ["computer-vision", "Computer Vision"], ["federated-learning", "Federated Learning"],
+    ["robustness", "Robustness"], ["trustworthy-ai", "Trustworthy AI"],
+    ["graph-learning", "Graph Learning"], ["time-series", "Time Series"],
+    ["quantum", "Quantum"], ["healthcare", "Healthcare & Bioinformatics"], ["systems", "Systems & IoT"]
   ];
   var tools = document.createElement("section");
   tools.className = "publication-tools";
@@ -244,13 +246,16 @@
     Array.from(topicButtons.children).forEach(function (button) {
       button.setAttribute("aria-pressed", String(topic === button.value));
     });
+    // Retain distinct NLP tags on older papers, but show them in the LLMs filter.
     var visible = 0;
     groups.forEach(function (group) {
       var count = 0;
       group.years.forEach(function (year) {
         var matches = 0;
         year.papers.forEach(function (paper) {
-          var show = (!topic || paper.topics.includes(topic)) &&
+          var inTopic = !topic || paper.topics.includes(topic) ||
+            (topic === "llms" && paper.topics.includes("nlp"));
+          var show = inTopic &&
             words.every(function (word) { return paper.text.includes(word); });
           paper.element.hidden = !show;
           if (show) matches += 1;
@@ -263,13 +268,15 @@
       group.empty.hidden = count !== 0;
       visible += count;
     });
-    status.textContent = "Showing " + visible + " of " + total + " publications.";
+    status.textContent = "Showing " + visible + " of " + total + " publications." +
+      (topic === "llms" ? " The LLMs filter includes NLP." : "");
     reset.disabled = !query.value && !topic;
   }
   function readSearch() {
     var params = new URLSearchParams(window.location.search);
     query.value = params.get("q") || "";
-    topicSelect.value = params.get("topic") || "";
+    var topic = params.get("topic");
+    topicSelect.value = topic === "nlp" ? "llms" : topic || "";
     if (topicSelect.selectedIndex < 0) topicSelect.value = "";
     filter();
   }
