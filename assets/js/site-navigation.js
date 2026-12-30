@@ -108,6 +108,51 @@
     return text.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase()
       .replace(/[^\p{L}\p{N}]+/gu, " ").trim();
   }
+  // The source stays a single list per section for the weekly Scholar refresh.
+  // Read only the venue year, since paper titles can refer to other years.
+  function groupByYear(group) {
+    var buckets = new Map();
+    group.items.forEach(function (item) {
+      var venue = item.querySelector(".paper-venue");
+      var year = (venue ? venue.textContent : item.textContent).match(/\b(?:19|20)\d{2}\b/);
+      var key = item.dataset.featured === "true" ? "Featured" : year ? year[0] : "Undated";
+      if (!buckets.has(key)) buckets.set(key, []);
+      buckets.get(key).push({
+        element: item,
+        topics: (item.dataset.topics || "").split(/\s+/),
+        text: normalize(item.textContent + " " + (item.dataset.search || ""))
+      });
+    });
+    function rank(key) {
+      return key === "Featured" ? Infinity : Number(key) || 0;
+    }
+    var fragment = document.createDocumentFragment();
+    group.years = Array.from(buckets.keys()).sort(function (a, b) {
+      return rank(b) - rank(a);
+    }).map(function (key) {
+      var heading = document.createElement("h3");
+      heading.className = "publication-year";
+      heading.id = group.heading.id + "-" + key.toLowerCase();
+      heading.textContent = key;
+      var count = document.createElement("span");
+      heading.appendChild(count);
+      var list = document.createElement("ul");
+      list.setAttribute("aria-labelledby", heading.id);
+      var papers = buckets.get(key);
+      papers.forEach(function (paper) { list.appendChild(paper.element); });
+      fragment.appendChild(heading);
+      fragment.appendChild(list);
+      return { heading: heading, list: list, count: count, papers: papers };
+    });
+    group.list.replaceWith(fragment);
+  }
+
+  var topics = [
+    ["", "All topics"], ["machine-learning", "Machine Learning"], ["llms", "LLMs"],
+    ["computer-vision", "Computer Vision"], ["multimodal-ai", "Multimodal AI"],
+    ["graph-learning", "Graph Learning"], ["nlp", "NLP"], ["trustworthy-ai", "Trustworthy AI"],
+    ["healthcare", "Healthcare & Bioinformatics"], ["quantum", "Quantum"], ["systems", "Systems & IoT"]
+  ];
   var tools = document.createElement("section");
   tools.className = "publication-tools";
   tools.setAttribute("aria-label", "Find publications");
@@ -127,14 +172,12 @@
     link.appendChild(label);
     link.appendChild(group.count);
     jumps.appendChild(link);
-    group.searchText = group.items.map(function (item) {
-      return normalize(item.textContent + " " + (item.dataset.search || ""));
-    });
     group.empty = document.createElement("p");
     group.empty.className = "publication-empty";
-    group.empty.textContent = "No " + group.definition.emptyLabel + " match your search.";
+    group.empty.textContent = "No " + group.definition.emptyLabel + " match these filters.";
     group.empty.hidden = true;
     group.list.after(group.empty);
+    groupByYear(group);
   });
   var form = document.createElement("form");
   form.setAttribute("role", "search");
@@ -162,6 +205,31 @@
   help.className = "publication-help";
   help.textContent = "Search by title, author, venue, or year.";
   tools.appendChild(help);
+  var topicLabel = document.createElement("label");
+  topicLabel.htmlFor = "publication-topic";
+  topicLabel.id = "publication-topic-label";
+  topicLabel.textContent = "Filter by topic";
+  tools.appendChild(topicLabel);
+  var topicSelect = document.createElement("select");
+  topicSelect.id = "publication-topic";
+  var topicButtons = document.createElement("div");
+  topicButtons.className = "publication-topics";
+  topicButtons.setAttribute("role", "group");
+  topicButtons.setAttribute("aria-labelledby", topicLabel.id);
+  topics.forEach(function (topic) {
+    topicSelect.add(new Option(topic[1], topic[0]));
+    var button = document.createElement("button");
+    button.type = "button";
+    button.value = topic[0];
+    button.textContent = topic[1];
+    button.addEventListener("click", function () {
+      topicSelect.value = button.value;
+      updateSearch();
+    });
+    topicButtons.appendChild(button);
+  });
+  tools.appendChild(topicButtons);
+  tools.appendChild(topicSelect);
   var status = document.createElement("p");
   status.className = "publication-status";
   status.setAttribute("role", "status");
@@ -172,23 +240,37 @@
   var total = groups.reduce(function (sum, group) { return sum + group.items.length; }, 0);
   function filter() {
     var words = normalize(query.value).split(" ").filter(Boolean);
+    var topic = topicSelect.value;
+    Array.from(topicButtons.children).forEach(function (button) {
+      button.setAttribute("aria-pressed", String(topic === button.value));
+    });
     var visible = 0;
     groups.forEach(function (group) {
       var count = 0;
-      group.items.forEach(function (item, index) {
-        var matches = words.every(function (word) { return group.searchText[index].includes(word); });
-        item.hidden = !matches;
-        if (matches) count += 1;
+      group.years.forEach(function (year) {
+        var matches = 0;
+        year.papers.forEach(function (paper) {
+          var show = (!topic || paper.topics.includes(topic)) &&
+            words.every(function (word) { return paper.text.includes(word); });
+          paper.element.hidden = !show;
+          if (show) matches += 1;
+        });
+        year.heading.hidden = year.list.hidden = matches === 0;
+        year.count.textContent = matches === 1 ? "1 paper" : matches + " papers";
+        count += matches;
       });
       group.count.textContent = String(count);
       group.empty.hidden = count !== 0;
       visible += count;
     });
     status.textContent = "Showing " + visible + " of " + total + " publications.";
-    reset.disabled = query.value.length === 0;
+    reset.disabled = !query.value && !topic;
   }
   function readSearch() {
-    query.value = new URLSearchParams(window.location.search).get("q") || "";
+    var params = new URLSearchParams(window.location.search);
+    query.value = params.get("q") || "";
+    topicSelect.value = params.get("topic") || "";
+    if (topicSelect.selectedIndex < 0) topicSelect.value = "";
     filter();
   }
   function updateSearch() {
@@ -196,12 +278,16 @@
     var value = query.value.trim();
     if (value) url.searchParams.set("q", value);
     else url.searchParams.delete("q");
+    if (topicSelect.value) url.searchParams.set("topic", topicSelect.value);
+    else url.searchParams.delete("topic");
     if (url.href !== window.location.href) window.history.replaceState(window.history.state, "", url);
     filter();
   }
   query.addEventListener("input", updateSearch);
+  topicSelect.addEventListener("change", updateSearch);
   function clear() {
     query.value = "";
+    topicSelect.value = "";
     updateSearch();
     query.focus();
   }
