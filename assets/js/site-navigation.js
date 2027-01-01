@@ -115,7 +115,7 @@
     group.items.forEach(function (item) {
       var venue = item.querySelector(".paper-venue");
       var year = (venue ? venue.textContent : item.textContent).match(/\b(?:19|20)\d{2}\b/);
-      var key = item.dataset.featured === "true" ? "Featured" : year ? year[0] : "Undated";
+      var key = year ? year[0] : "Undated";
       if (!buckets.has(key)) buckets.set(key, []);
       buckets.get(key).push({
         element: item,
@@ -123,12 +123,9 @@
         text: normalize(item.textContent + " " + (item.dataset.search || ""))
       });
     });
-    function rank(key) {
-      return key === "Featured" ? Infinity : Number(key) || 0;
-    }
     var fragment = document.createDocumentFragment();
     group.years = Array.from(buckets.keys()).sort(function (a, b) {
-      return rank(b) - rank(a);
+      return (Number(b) || 0) - (Number(a) || 0);
     }).map(function (key) {
       var heading = document.createElement("h3");
       heading.className = "publication-year";
