@@ -108,6 +108,16 @@
     return text.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase()
       .replace(/[^\p{L}\p{N}]+/gu, " ").trim();
   }
+  // Keep the original tags searchable. Group both paper tags and incoming links.
+  var topicGroups = new Map([
+    ["nlp", "llms"],
+    ["graph-neural-networks", "graph-learning"],
+    ["multimodal-reasoning", "multimodal-ai"]
+  ]);
+  function filterTopic(id) {
+    return topicGroups.get(id) || id;
+  }
+
   // The source stays a single list per section for the weekly Scholar refresh.
   // Read only the venue year, since paper titles can refer to other years.
   function groupByYear(group) {
@@ -117,11 +127,16 @@
       var year = (venue ? venue.textContent : item.textContent).match(/\b(?:19|20)\d{2}\b/);
       var key = year ? year[0] : "Undated";
       if (!buckets.has(key)) buckets.set(key, []);
+      var tags = (item.dataset.topics || "").split(/\s+/);
+      var words = tags.join(" ");
+      if (tags.includes("explainability")) words += " interpretability";
+      if (tags.includes("graph-neural-networks")) words += " GNN GNNs";
+      if (tags.includes("unsupervised-learning")) words += " clustering";
       buckets.get(key).push({
         element: item,
-        topics: (item.dataset.topics || "").split(/\s+/),
+        topics: tags.map(filterTopic),
         text: normalize(item.textContent + " " + (item.dataset.search || "")),
-        topicWords: normalize((item.dataset.topics || "").replace(/\bexplainability\b/g, "explainability interpretability")).split(" ")
+        topicWords: normalize(words).split(" ")
       });
     });
     var fragment = document.createDocumentFragment();
@@ -148,10 +163,10 @@
   var topics = [
     ["", "All topics"], ["machine-learning", "Machine Learning"],
     ["deep-learning", "Deep Learning"], ["llms", "LLMs & NLP"],
-    ["agentic-systems", "Agentic Systems"], ["multimodal-ai", "Multimodal AI"],
+    ["agentic-systems", "Agentic Systems"], ["multimodal-ai", "Multimodal AI & Reasoning"],
     ["computer-vision", "Computer Vision"], ["federated-learning", "Federated Learning"],
     ["robustness", "Robustness"], ["trustworthy-ai", "Trustworthy AI"],
-    ["graph-learning", "Graph Learning"], ["time-series", "Time Series"],
+    ["graph-learning", "Graph Learning & GNNs"], ["time-series", "Time Series"],
     ["quantum", "Quantum"], ["healthcare", "Healthcare & Bioinformatics"], ["systems", "Systems & IoT"]
   ];
   // Specific research-card destinations are independent of text search.
@@ -161,11 +176,9 @@
     ["causal-modeling", "Causal Modeling"],
     ["explainability", "Explainability"],
     ["finance", "Finance"],
-    ["graph-neural-networks", "Graph Neural Networks"],
     ["industrial-autonomous-systems", "Industry & Autonomy"],
     ["large-language-models", "Large Language Models"],
     ["model-evaluation", "Model Evaluation"],
-    ["multimodal-reasoning", "Multimodal Reasoning"],
     ["quantum-machine-learning", "Quantum Machine Learning"],
     ["reinforcement-learning", "Reinforcement Learning"],
     ["safety", "Safety"],
@@ -277,15 +290,13 @@
     topicButtons.querySelectorAll("button").forEach(function (button) {
       button.setAttribute("aria-pressed", String(topic === button.value));
     });
-    // Retain distinct NLP tags on older papers, but show them in the LLMs filter.
     var visible = 0;
     groups.forEach(function (group) {
       var count = 0;
       group.years.forEach(function (year) {
         var matches = 0;
         year.papers.forEach(function (paper) {
-          var inTopic = !topic || paper.topics.includes(topic) ||
-            (topic === "llms" && paper.topics.includes("nlp"));
+          var inTopic = !topic || paper.topics.includes(topic);
           var show = inTopic &&
             words.every(function (word) { return paper.text.includes(word) || paper.topicWords.includes(word); });
           paper.element.hidden = !show;
@@ -300,14 +311,14 @@
       visible += count;
     });
     status.textContent = "Showing " + visible + " of " + total + " publications." +
-      (topic === "llms" ? " Includes NLP papers." : "");
+      (topic === "llms" ? " Includes NLP papers." : "") +
+      (topic === "unsupervised-learning" ? " Includes clustering methods and related feature selection." : "");
     reset.disabled = !query.value && !topic;
   }
   function readSearch() {
     var params = new URLSearchParams(window.location.search);
     query.value = params.get("q") || "";
-    var topic = params.get("topic");
-    topicSelect.value = topic === "nlp" ? "llms" : topic || "";
+    topicSelect.value = filterTopic(params.get("topic") || "");
     if (topicSelect.selectedIndex < 0) topicSelect.value = "";
     filter();
   }

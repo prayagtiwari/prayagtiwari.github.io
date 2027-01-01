@@ -28,7 +28,7 @@ Our **[Multimodal AI Lab]({{ '/people/' | relative_url }})** studies how AI mode
     <span class="research-card-topics">
       <a href="{{ publications_url }}?topic=quantum-machine-learning#publication-filters">Quantum machine learning</a>
       <a href="{{ publications_url }}?topic=deep-learning#publication-filters">Deep learning</a>
-      <a href="{{ publications_url }}?topic=graph-neural-networks#publication-filters">Graph neural networks</a>
+      <a href="{{ publications_url }}?topic=graph-learning#publication-filters">Graph learning &amp; GNNs</a>
       <a href="{{ publications_url }}?topic=federated-learning#publication-filters">Federated learning</a>
       <a href="{{ publications_url }}?topic=reinforcement-learning#publication-filters">Reinforcement learning</a>
       <a href="{{ publications_url }}?topic=unsupervised-learning#publication-filters">Unsupervised learning</a>
@@ -39,7 +39,7 @@ Our **[Multimodal AI Lab]({{ '/people/' | relative_url }})** studies how AI mode
     <span class="research-card-topics">
       <a href="{{ publications_url }}?topic=large-language-models#publication-filters">Large language models</a>
       <a href="{{ publications_url }}?topic=computer-vision#publication-filters">Computer vision</a>
-      <a href="{{ publications_url }}?topic=multimodal-reasoning#publication-filters">Multimodal reasoning</a>
+      <a href="{{ publications_url }}?topic=multimodal-ai#publication-filters">Multimodal AI &amp; reasoning</a>
       <a href="{{ publications_url }}?topic=agentic-systems#publication-filters">Agentic systems</a>
       <a href="{{ publications_url }}?topic=audio-visual-generation#publication-filters">Audio-visual generation</a>
     </span>
