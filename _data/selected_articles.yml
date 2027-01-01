@@ -108,7 +108,8 @@
       year: 2026
       url: "https://arxiv.org/abs/2608.19043"
     - title: "Enhancing Quantum Machine Learning: The Power of Non-Linear Optical Reproducing Kernels"
-      authors: "Tiwari P, Dehdashti S, Safty KH, Bruza P, Notzel J"
+      authors: "Dehdashti S*, Tiwari P*, El Safty KH*, Bruza P, Nötzel J"
+      author_note: "* Co-first authors"
       venue: "Preprint"
       year: 2024
       url: "https://arxiv.org/abs/2407.13809"

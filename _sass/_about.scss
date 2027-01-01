@@ -152,6 +152,7 @@
     text-align: right;
   }
 
+  .paper-author-note { color: var(--muted); font-style: italic; }
   .paper-resources { display: inline-flex; gap: .75rem; }
 
   @media (max-width: 43em) {

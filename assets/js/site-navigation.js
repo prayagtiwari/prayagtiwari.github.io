@@ -154,6 +154,7 @@
   ];
   var tools = document.createElement("section");
   tools.className = "publication-tools";
+  tools.id = "publication-filters";
   tools.setAttribute("aria-label", "Find publications");
   var jumps = document.createElement("nav");
   jumps.className = "publication-jumps";

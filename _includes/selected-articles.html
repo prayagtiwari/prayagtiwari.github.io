@@ -5,10 +5,11 @@
   <li>
     <div class="paper-info">
       <a class="paper-title" href="{{ paper.url | escape }}">{% if paper.alias %}{{ paper.alias | escape }} · {% endif %}{{ paper.title | escape }}</a>
-      <span class="paper-authors">{{ paper.authors | escape | replace: 'Tiwari P', '<strong>Tiwari P</strong>' }}</span>
+      <span class="paper-authors">{{ paper.authors | escape | replace: 'Tiwari P', '<strong>Tiwari P</strong>' | replace: '*', '<sup>*</sup>' }}</span>
     </div>
     <div class="paper-meta">
       <span class="paper-venue" data-venue="{{ paper.venue | escape }}">{{ paper.venue | escape }} {{ paper.year }}</span>
+      {% if paper.author_note %}<span class="paper-author-note">{{ paper.author_note | escape }}</span>{% endif %}
       {% if paper.oral %}<span class="paper-oral">Oral</span>{% endif %}
       {% if paper.resources %}
       <span class="paper-resources">
