@@ -264,7 +264,7 @@ html { font-size: 16px; scroll-padding-top: 1.5rem; }
 .archive__content .publication-help { margin: .6rem 0 0; color: var(--muted); font-size: .875rem; line-height: 1.6; }
 #publication-topic-label { margin-top: 1rem; }
 .publication-topics { display: flex; flex-wrap: wrap; gap: .35rem; }
-.publication-topics button {
+.publication-topics button, .publication-topics select {
   min-height: 36px;
   padding: .35rem .43rem;
   border: 1px solid #cadde2;
@@ -277,8 +277,19 @@ html { font-size: 16px; scroll-padding-top: 1.5rem; }
   line-height: 1.4;
   cursor: pointer;
 }
-.publication-topics button:hover { border-color: var(--accent); background: #eaf3f5; }
-.publication-topics button[aria-pressed="true"] { border-color: var(--accent); background: var(--accent); color: #fff; }
+.publication-topics select {
+  width: auto;
+  max-width: 100%;
+  margin: 0;
+  padding-inline: .65rem;
+  appearance: auto;
+  background-image: none;
+  field-sizing: content;
+}
+.publication-topics button:hover, .publication-topics select:hover { border-color: var(--accent); background: #eaf3f5; }
+.publication-topics button[aria-pressed="true"], .publication-topics select.is-active { border-color: var(--accent); background: var(--accent); color: #fff; }
+.publication-topics option { background: #fff; color: var(--ink); }
+.publication-topics select:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 #publication-topic { display: none; }
 .archive__content .publication-status { margin: .75rem 0 0; font-size: .875rem; font-weight: 650; }
 .archive__content .publication-empty { margin-top: 1rem; color: var(--muted); font-size: .95rem; }

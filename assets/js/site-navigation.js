@@ -120,7 +120,8 @@
       buckets.get(key).push({
         element: item,
         topics: (item.dataset.topics || "").split(/\s+/),
-        text: normalize(item.textContent + " " + (item.dataset.search || ""))
+        text: normalize(item.textContent + " " + (item.dataset.search || "")),
+        topicWords: normalize((item.dataset.topics || "").replace(/\bexplainability\b/g, "explainability interpretability")).split(" ")
       });
     });
     var fragment = document.createDocumentFragment();
@@ -145,12 +146,30 @@
   }
 
   var topics = [
-    ["", "All topics"], ["machine-learning", "Machine Learning"], ["llms", "LLMs"],
+    ["", "All topics"], ["machine-learning", "Machine Learning"],
+    ["deep-learning", "Deep Learning"], ["llms", "LLMs & NLP"],
     ["agentic-systems", "Agentic Systems"], ["multimodal-ai", "Multimodal AI"],
     ["computer-vision", "Computer Vision"], ["federated-learning", "Federated Learning"],
     ["robustness", "Robustness"], ["trustworthy-ai", "Trustworthy AI"],
     ["graph-learning", "Graph Learning"], ["time-series", "Time Series"],
     ["quantum", "Quantum"], ["healthcare", "Healthcare & Bioinformatics"], ["systems", "Systems & IoT"]
+  ];
+  // Specific research-card destinations are independent of text search.
+  // Keep the main topic buttons compact and offer all topics in the mobile menu.
+  var moreTopics = [
+    ["audio-visual-generation", "Audio-visual Generation"],
+    ["causal-modeling", "Causal Modeling"],
+    ["explainability", "Explainability"],
+    ["finance", "Finance"],
+    ["graph-neural-networks", "Graph Neural Networks"],
+    ["industrial-autonomous-systems", "Industry & Autonomy"],
+    ["large-language-models", "Large Language Models"],
+    ["model-evaluation", "Model Evaluation"],
+    ["multimodal-reasoning", "Multimodal Reasoning"],
+    ["quantum-machine-learning", "Quantum Machine Learning"],
+    ["reinforcement-learning", "Reinforcement Learning"],
+    ["safety", "Safety"],
+    ["unsupervised-learning", "Unsupervised Learning"]
   ];
   var tools = document.createElement("section");
   tools.className = "publication-tools";
@@ -203,7 +222,7 @@
   var help = document.createElement("p");
   help.id = "publication-search-help";
   help.className = "publication-help";
-  help.textContent = "Search by title, author, venue, or year.";
+  help.textContent = "Search by title, author, venue, year or topic.";
   tools.appendChild(help);
   var topicLabel = document.createElement("label");
   topicLabel.htmlFor = "publication-topic";
@@ -228,6 +247,18 @@
     });
     topicButtons.appendChild(button);
   });
+  var extra = document.createElement("select");
+  extra.setAttribute("aria-label", "More topics");
+  extra.add(new Option("More topics", ""));
+  moreTopics.forEach(function (topic) {
+    topicSelect.add(new Option(topic[1], topic[0]));
+    extra.add(new Option(topic[1], topic[0]));
+  });
+  extra.addEventListener("change", function () {
+    topicSelect.value = extra.value;
+    updateSearch();
+  });
+  topicButtons.appendChild(extra);
   tools.appendChild(topicButtons);
   tools.appendChild(topicSelect);
   var status = document.createElement("p");
@@ -241,7 +272,9 @@
   function filter() {
     var words = normalize(query.value).split(" ").filter(Boolean);
     var topic = topicSelect.value;
-    Array.from(topicButtons.children).forEach(function (button) {
+    extra.value = moreTopics.some(function (pair) { return pair[0] === topic; }) ? topic : "";
+    extra.classList.toggle("is-active", !!extra.value);
+    topicButtons.querySelectorAll("button").forEach(function (button) {
       button.setAttribute("aria-pressed", String(topic === button.value));
     });
     // Retain distinct NLP tags on older papers, but show them in the LLMs filter.
@@ -254,7 +287,7 @@
           var inTopic = !topic || paper.topics.includes(topic) ||
             (topic === "llms" && paper.topics.includes("nlp"));
           var show = inTopic &&
-            words.every(function (word) { return paper.text.includes(word); });
+            words.every(function (word) { return paper.text.includes(word) || paper.topicWords.includes(word); });
           paper.element.hidden = !show;
           if (show) matches += 1;
         });
@@ -267,7 +300,7 @@
       visible += count;
     });
     status.textContent = "Showing " + visible + " of " + total + " publications." +
-      (topic === "llms" ? " The LLMs filter includes NLP." : "");
+      (topic === "llms" ? " Includes NLP papers." : "");
     reset.disabled = !query.value && !topic;
   }
   function readSearch() {

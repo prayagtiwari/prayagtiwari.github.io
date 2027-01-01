@@ -26,40 +26,40 @@ Our **[Multimodal AI Lab]({{ '/people/' | relative_url }})** studies how AI mode
   <li>
     <span class="research-card-heading">{% include site-icon.html name="learning" %}<strong>Machine Learning</strong></span>
     <span class="research-card-topics">
-      <a href="{{ publications_url }}?topic=quantum#publication-filters">Quantum machine learning</a>
-      <a href="{{ publications_url }}?q=Deep+learning#publication-filters">Deep learning</a>
-      <a href="{{ publications_url }}?topic=graph-learning#publication-filters">Graph neural networks</a>
+      <a href="{{ publications_url }}?topic=quantum-machine-learning#publication-filters">Quantum machine learning</a>
+      <a href="{{ publications_url }}?topic=deep-learning#publication-filters">Deep learning</a>
+      <a href="{{ publications_url }}?topic=graph-neural-networks#publication-filters">Graph neural networks</a>
       <a href="{{ publications_url }}?topic=federated-learning#publication-filters">Federated learning</a>
-      <a href="{{ publications_url }}?q=Reinforcement+learning#publication-filters">Reinforcement learning</a>
-      <a href="{{ publications_url }}?q=Unsupervised#publication-filters">Unsupervised learning</a>
+      <a href="{{ publications_url }}?topic=reinforcement-learning#publication-filters">Reinforcement learning</a>
+      <a href="{{ publications_url }}?topic=unsupervised-learning#publication-filters">Unsupervised learning</a>
     </span>
   </li>
   <li>
     <span class="research-card-heading">{% include site-icon.html name="multimodal" %}<strong>Multimodal &amp; Agentic AI</strong></span>
     <span class="research-card-topics">
-      <a href="{{ publications_url }}?topic=llms#publication-filters">Large language models</a>
+      <a href="{{ publications_url }}?topic=large-language-models#publication-filters">Large language models</a>
       <a href="{{ publications_url }}?topic=computer-vision#publication-filters">Computer vision</a>
-      <a href="{{ publications_url }}?topic=multimodal-ai#publication-filters">Multimodal reasoning</a>
+      <a href="{{ publications_url }}?topic=multimodal-reasoning#publication-filters">Multimodal reasoning</a>
       <a href="{{ publications_url }}?topic=agentic-systems#publication-filters">Agentic systems</a>
-      <a href="{{ publications_url }}?q=Audio-visual+generation#publication-filters">Audio-visual generation</a>
+      <a href="{{ publications_url }}?topic=audio-visual-generation#publication-filters">Audio-visual generation</a>
     </span>
   </li>
   <li>
     <span class="research-card-heading">{% include site-icon.html name="applications" %}<strong>Applications</strong></span>
     <span class="research-card-topics">
       <a href="{{ publications_url }}?topic=healthcare#publication-filters">Healthcare &amp; bioinformatics</a>
-      <a href="{{ publications_url }}?q=Finance#publication-filters">Finance</a>
-      <a href="{{ publications_url }}?topic=systems#publication-filters">Industrial and autonomous systems</a>
+      <a href="{{ publications_url }}?topic=finance#publication-filters">Finance</a>
+      <a href="{{ publications_url }}?topic=industrial-autonomous-systems#publication-filters">Industrial and autonomous systems</a>
     </span>
   </li>
   <li>
     <span class="research-card-heading">{% include site-icon.html name="trust" %}<strong>Trustworthy AI</strong></span>
     <span class="research-card-topics">
-      <a href="{{ publications_url }}?q=Model+evaluation#publication-filters">Model evaluation</a>
-      <a href="{{ publications_url }}?q=Causal#publication-filters">Causal modeling</a>
+      <a href="{{ publications_url }}?topic=model-evaluation#publication-filters">Model evaluation</a>
+      <a href="{{ publications_url }}?topic=causal-modeling#publication-filters">Causal modeling</a>
       <a href="{{ publications_url }}?topic=robustness#publication-filters">Robustness</a>
-      <a href="{{ publications_url }}?q=Safety#publication-filters">Safety</a>
-      <a href="{{ publications_url }}?q=Explainability#publication-filters">Explainability and interpretability</a>
+      <a href="{{ publications_url }}?topic=safety#publication-filters">Safety</a>
+      <a href="{{ publications_url }}?topic=explainability#publication-filters">Explainability and interpretability</a>
     </span>
   </li>
 </ul>
