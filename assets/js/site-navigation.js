@@ -163,10 +163,10 @@
   var topics = [
     ["", "All topics"], ["machine-learning", "Machine Learning"],
     ["deep-learning", "Deep Learning"], ["llms", "LLMs & NLP"],
-    ["agentic-systems", "Agentic Systems"], ["multimodal-ai", "Multimodal AI & Reasoning"],
+    ["agentic-systems", "Agentic Systems"], ["multimodal-ai", "Multimodal AI"],
     ["computer-vision", "Computer Vision"], ["federated-learning", "Federated Learning"],
     ["robustness", "Robustness"], ["trustworthy-ai", "Trustworthy AI"],
-    ["graph-learning", "Graph Learning & GNNs"], ["time-series", "Time Series"],
+    ["graph-learning", "Graph Learning"], ["time-series", "Time Series"],
     ["quantum", "Quantum"], ["healthcare", "Healthcare & Bioinformatics"], ["systems", "Systems & IoT"]
   ];
   // Specific research-card destinations are independent of text search.
