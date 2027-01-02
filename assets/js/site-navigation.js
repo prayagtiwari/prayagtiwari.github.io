@@ -283,7 +283,10 @@
   content.insertBefore(tools, groups[0].heading);
   var total = groups.reduce(function (sum, group) { return sum + group.items.length; }, 0);
   function filter() {
-    var words = normalize(query.value).split(" ").filter(Boolean);
+    // The full topic name also matches papers without "and" in their metadata.
+    var words = normalize(query.value)
+      .replace(/\bexplainability and interpretability\b/g, "explainability interpretability")
+      .split(" ").filter(Boolean);
     var topic = topicSelect.value;
     extra.value = moreTopics.some(function (pair) { return pair[0] === topic; }) ? topic : "";
     extra.classList.toggle("is-active", !!extra.value);

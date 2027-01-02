@@ -37,7 +37,7 @@ Our **[Multimodal AI Lab]({{ '/people/' | relative_url }})** studies how AI mode
   <li>
     <span class="research-card-heading">{% include site-icon.html name="multimodal" %}<strong>Multimodal &amp; Agentic AI</strong></span>
     <span class="research-card-topics">
-      <a href="{{ publications_url }}?topic=large-language-models#publication-filters">Large language models</a>
+      <a href="{{ publications_url }}?topic=large-language-models#publication-filters" title="Large language models" aria-label="LLMs (large language models)">LLMs</a>
       <a href="{{ publications_url }}?topic=computer-vision#publication-filters">Computer vision</a>
       <a href="{{ publications_url }}?topic=multimodal-ai#publication-filters">Multimodal AI</a>
       <a href="{{ publications_url }}?topic=agentic-systems#publication-filters">Agentic systems</a>
@@ -59,7 +59,7 @@ Our **[Multimodal AI Lab]({{ '/people/' | relative_url }})** studies how AI mode
       <a href="{{ publications_url }}?topic=causal-modeling#publication-filters">Causal modeling</a>
       <a href="{{ publications_url }}?topic=robustness#publication-filters">Robustness</a>
       <a href="{{ publications_url }}?topic=safety#publication-filters">Safety</a>
-      <a href="{{ publications_url }}?topic=explainability#publication-filters">Explainability and interpretability</a>
+      <a href="{{ publications_url }}?topic=explainability#publication-filters" title="Explainability and interpretability" aria-label="Explainability and interpretability">Explainability</a>
     </span>
   </li>
 </ul>
