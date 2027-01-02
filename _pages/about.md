@@ -37,7 +37,7 @@ Our **[Multimodal AI Lab]({{ '/people/' | relative_url }})** studies how AI mode
   <li>
     <span class="research-card-heading">{% include site-icon.html name="multimodal" %}<strong>Multimodal &amp; Agentic AI</strong></span>
     <span class="research-card-topics">
-      <a href="{{ publications_url }}?topic=large-language-models#publication-filters" title="Large language models" aria-label="LLMs (large language models)">LLMs</a>
+      <a href="{{ publications_url }}?topic=large-language-models#publication-filters">Large language models</a>
       <a href="{{ publications_url }}?topic=computer-vision#publication-filters">Computer vision</a>
       <a href="{{ publications_url }}?topic=multimodal-ai#publication-filters">Multimodal AI</a>
       <a href="{{ publications_url }}?topic=agentic-systems#publication-filters">Agentic systems</a>
