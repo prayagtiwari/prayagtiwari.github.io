@@ -364,7 +364,35 @@ html { font-size: 16px; scroll-padding-top: 1.5rem; }
   .site-shell .sidebar .author__name { font-size: .97rem; }
   .site-shell .sidebar .author__bio { font-size: .875rem; }
   .site-shell .author__urls-wrapper button { max-width: 76px; padding: .55rem .6rem; font-size: .8125rem; line-height: 1.35; }
-  .page-home .archive__content > ul:first-of-type, .page-people .archive__content > ul, .contact-details { grid-template-columns: minmax(0, 1fr); }
+  .page-people .archive__content > ul, .contact-details { grid-template-columns: minmax(0, 1fr); }
+
+  /* Keep every topic visible and easy to tap on phones. */
+  .page-home .archive__content > ul:first-of-type {
+    grid-template-columns: minmax(0, 1fr);
+    gap: .5rem;
+    margin: 0;
+
+    > li { padding: .5rem .625rem; }
+    .research-card-heading {
+      gap: .45rem;
+      margin-bottom: .375rem;
+
+      .site-icon { width: 1.625rem; height: 1.625rem; }
+    }
+    .research-card-topics {
+      gap: .25rem;
+      margin-top: 0;
+
+      a {
+        min-height: 2.75rem;
+        padding: .125rem .375rem;
+        line-height: 1.25;
+      }
+    }
+    + hr { margin: .875rem 0; }
+    + hr + h2 { margin-top: .875rem; }
+  }
+  .page-home #my-research-interests { margin-bottom: .625rem; }
   .page-home .archive__content > p:first-child { font-size: 1.08rem; }
   .page-home .archive__content > p:nth-of-type(2) { padding: 1rem; }
   .project-entry { padding: 1.1rem; }
